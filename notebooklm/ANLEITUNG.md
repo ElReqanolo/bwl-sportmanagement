@@ -2,8 +2,8 @@
 
 Hier liegt alles, um für jedes Thema der Lernseite ein **Lernvideo** (Video Overview) und einen **Podcast** (Audio Overview) zu erstellen und auf der Seite einzubauen – genau wie auf der Mathe-Seite.
 
-- `quellen/` – eine Quelldatei pro Thema (`b_grund.md`, `m_plz.md`, …) und eine pro Fach (`bwl_gesamt.md`, `marketing_gesamt.md`). Sie enthalten Erklärung, Spickzettel, Klausuraufgabe mit Musterlösung und alle Übungsfragen der Seite.
-- `export.js` – erzeugt die Quellen neu, wenn sich Inhalte in `bwl.js` oder `marketing.js` ändern: `node notebooklm/export.js`
+- `NotebookLM_Quellen/` – gleicher Aufbau wie bei der Mathe-Seite: pro Fach ein Ordner mit nummerierten Themen-Dateien (`BWL/01_…md`, `Marketing/04_Produktlebenszyklus.md`, …) und eine Datei mit allen Themen (`BWL_alle_Themen.md`, `Marketing_alle_Themen.md`). Jede Datei enthält Klausurrahmen, Erklärung, Klausuraufgabe mit Musterlösung, Spickzettel, Formeln/Rechenbeispiele und alle Prüfungsfragen mit Antworten – nur aus deinen neuen Unterlagen.
+- `export.js` – erzeugt die Quellen neu, wenn sich Inhalte in `bwl.js` oder `marketing.js` ändern: `node notebooklm/export.js` (schreibt nach `notebooklm/NotebookLM_Quellen/`)
 
 ## 1. Notebook anlegen
 
@@ -11,8 +11,8 @@ Hier liegt alles, um für jedes Thema der Lernseite ein **Lernvideo** (Video Ove
 2. Am besten **ein Notebook pro Fach**: „BWL Sportmanagement“ und „Marketing Sportmanagement“.
 3. Als Quellen hochladen:
    - die Original-PDFs aus dem Studium (BWL-Zusammenfassung, BWL-Fragen bzw. Marketing-Zusammenfassung),
-   - `quellen/bwl_gesamt.md` bzw. `quellen/marketing_gesamt.md`,
-   - alle Themen-Dateien des Fachs (`quellen/b_*.md` bzw. `quellen/m_*.md`).
+   - `NotebookLM_Quellen/BWL_alle_Themen.md` bzw. `Marketing_alle_Themen.md`,
+   - alle Themen-Dateien aus dem Fach-Ordner `NotebookLM_Quellen/BWL/` bzw. `NotebookLM_Quellen/Marketing/`.
 4. Für ein **Themen-Video oder -Podcast** links in der Quellenliste nur die passende Themen-Datei (und das PDF) anhaken, alle anderen abwählen. Für die **Fach-Folge** alles anhaken.
 
 ## 2. Podcast erstellen (Audio Overview)
@@ -98,28 +98,28 @@ Jedes Video und jeder Podcast gibt beim ersten vollständigen Anschauen/Anhören
 
 | Thema | Quelle hochladen | Datei Podcast | Datei Video |
 |---|---|---|---|
-| **Ganzes Fach** | `quellen/bwl_gesamt.md` + die PDFs | `podcast/nlm/bwl.m4a` | `video/bwl.mp4` |
-| Grundlagen & ökonomisches Prinzip | `quellen/b_grund.md` | `podcast/nlm/b_grund.m4a` | `video/b_grund.mp4` |
-| Unternehmensziele & Zielbeziehungen | `quellen/b_ziele.md` | `podcast/nlm/b_ziele.m4a` | `video/b_ziele.mp4` |
-| Stakeholder & Shareholder | `quellen/b_stake.md` | `podcast/nlm/b_stake.m4a` | `video/b_stake.mp4` |
-| Umweltanalyse: Five Forces, PESTEL, SWOT | `quellen/b_umwelt.md` | `podcast/nlm/b_umwelt.m4a` | `video/b_umwelt.mp4` |
-| Gründung, Businessplan & Rechtsform | `quellen/b_gruend.md` | `podcast/nlm/b_gruend.m4a` | `video/b_gruend.mp4` |
-| Organisation & Zentralisierung | `quellen/b_org.md` | `podcast/nlm/b_org.m4a` | `video/b_org.mp4` |
-| Unternehmensführung & Führungsstile | `quellen/b_fuehr.md` | `podcast/nlm/b_fuehr.m4a` | `video/b_fuehr.mp4` |
-| Motivation & Herzberg | `quellen/b_motiv.md` | `podcast/nlm/b_motiv.m4a` | `video/b_motiv.mp4` |
-| Unternehmenskultur & Kompetenzen | `quellen/b_kultur.md` | `podcast/nlm/b_kultur.m4a` | `video/b_kultur.mp4` |
-| Vision, Mission & Strategie | `quellen/b_strat.md` | `podcast/nlm/b_strat.m4a` | `video/b_strat.mp4` |
+| **Ganzes Fach** | `BWL_alle_Themen.md` + die PDFs | `podcast/nlm/bwl.m4a` | `video/bwl.mp4` |
+| Grundlagen & ökonomisches Prinzip | `BWL/01_Grundlagen_und_oekonomisches_Prinzip.md` | `podcast/nlm/b_grund.m4a` | `video/b_grund.mp4` |
+| Unternehmensziele & Zielbeziehungen | `BWL/02_Unternehmensziele_und_Zielbeziehungen.md` | `podcast/nlm/b_ziele.m4a` | `video/b_ziele.mp4` |
+| Stakeholder & Shareholder | `BWL/03_Stakeholder_und_Shareholder.md` | `podcast/nlm/b_stake.m4a` | `video/b_stake.mp4` |
+| Umweltanalyse: Five Forces, PESTEL, SWOT | `BWL/04_Umweltanalyse_Five_Forces_PESTEL_SWOT.md` | `podcast/nlm/b_umwelt.m4a` | `video/b_umwelt.mp4` |
+| Gründung, Businessplan & Rechtsform | `BWL/05_Gruendung_Businessplan_und_Rechtsform.md` | `podcast/nlm/b_gruend.m4a` | `video/b_gruend.mp4` |
+| Organisation & Zentralisierung | `BWL/06_Organisation_und_Zentralisierung.md` | `podcast/nlm/b_org.m4a` | `video/b_org.mp4` |
+| Unternehmensführung & Führungsstile | `BWL/07_Unternehmensfuehrung_und_Fuehrungsstile.md` | `podcast/nlm/b_fuehr.m4a` | `video/b_fuehr.mp4` |
+| Motivation & Herzberg | `BWL/08_Motivation_und_Herzberg.md` | `podcast/nlm/b_motiv.m4a` | `video/b_motiv.mp4` |
+| Unternehmenskultur & Kompetenzen | `BWL/09_Unternehmenskultur_und_Kompetenzen.md` | `podcast/nlm/b_kultur.m4a` | `video/b_kultur.mp4` |
+| Vision, Mission & Strategie | `BWL/10_Vision_Mission_und_Strategie.md` | `podcast/nlm/b_strat.m4a` | `video/b_strat.mp4` |
 
 ### Marketing
 
 | Thema | Quelle hochladen | Datei Podcast | Datei Video |
 |---|---|---|---|
-| **Ganzes Fach** | `quellen/marketing_gesamt.md` + die PDFs | `podcast/nlm/marketing.m4a` | `video/marketing.mp4` |
-| Marketing-Mix & 7 P | `quellen/m_mix.md` | `podcast/nlm/m_mix.m4a` | `video/m_mix.mp4` |
-| Multisensorisches Marketing | `quellen/m_sinne.md` | `podcast/nlm/m_sinne.m4a` | `video/m_sinne.mp4` |
-| Werbekonzept | `quellen/m_werbung.md` | `podcast/nlm/m_werbung.m4a` | `video/m_werbung.mp4` |
-| Produktlebenszyklus | `quellen/m_plz.md` | `podcast/nlm/m_plz.m4a` | `video/m_plz.mp4` |
-| People & Process im Handel | `quellen/m_people.md` | `podcast/nlm/m_people.m4a` | `video/m_people.mp4` |
-| Promotion: Kommunikationspolitik | `quellen/m_promo.md` | `podcast/nlm/m_promo.m4a` | `video/m_promo.mp4` |
-| Absatzmarkt & Akteure | `quellen/m_markt.md` | `podcast/nlm/m_markt.m4a` | `video/m_markt.mp4` |
-| Betriebsarten & Transaktionen | `quellen/m_betrieb.md` | `podcast/nlm/m_betrieb.m4a` | `video/m_betrieb.mp4` |
+| **Ganzes Fach** | `Marketing_alle_Themen.md` + die PDFs | `podcast/nlm/marketing.m4a` | `video/marketing.mp4` |
+| Marketing-Mix & 7 P | `Marketing/01_Marketing_Mix_und_7_P.md` | `podcast/nlm/m_mix.m4a` | `video/m_mix.mp4` |
+| Multisensorisches Marketing | `Marketing/02_Multisensorisches_Marketing.md` | `podcast/nlm/m_sinne.m4a` | `video/m_sinne.mp4` |
+| Werbekonzept | `Marketing/03_Werbekonzept.md` | `podcast/nlm/m_werbung.m4a` | `video/m_werbung.mp4` |
+| Produktlebenszyklus | `Marketing/04_Produktlebenszyklus.md` | `podcast/nlm/m_plz.m4a` | `video/m_plz.mp4` |
+| People & Process im Handel | `Marketing/05_People_und_Process_im_Handel.md` | `podcast/nlm/m_people.m4a` | `video/m_people.mp4` |
+| Promotion: Kommunikationspolitik | `Marketing/06_Promotion_Kommunikationspolitik.md` | `podcast/nlm/m_promo.m4a` | `video/m_promo.mp4` |
+| Absatzmarkt & Akteure | `Marketing/07_Absatzmarkt_und_Akteure.md` | `podcast/nlm/m_markt.m4a` | `video/m_markt.mp4` |
+| Betriebsarten & Transaktionen | `Marketing/08_Betriebsarten_und_Transaktionen.md` | `podcast/nlm/m_betrieb.m4a` | `video/m_betrieb.mp4` |
