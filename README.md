@@ -1,0 +1,47 @@
+# Lern-Quest · BWL & Marketing (Sportmanagement)
+
+Spielerische Lernseite für den Studiengang Sportmanagement mit zwei Fächern: **BWL** und **Marketing**. `index.html` im Browser öffnen (läuft offline, ohne Build). Gleicher Aufbau wie die [Mathe-Lernseite](https://elreqanolo.github.io/mathe-lernen/): Startseite = Fachauswahl; XP, Level und Serie zählen fächerübergreifend. Der Speicherstand ist von der Mathe-Seite getrennt.
+
+Jedes Thema hat eine **Erklärung** (worum es geht, wie man die Aufgaben löst, typische Fehler und eine **Klausuraufgabe mit Musterlösung** zum Aufklappen), einen **Spickzettel**, **Übungsaufgaben** (Auswahl- und Zuordnungsfragen, bei jedem Durchgang neu gemischt), **Karteikarten** (Leitner-System) und den **Boss-Kampf** mit 10 gemischten Aufgaben. ❗ markiert, was laut Unterlagen klausurrelevant ist („!lernen“, „in Klausur Bsp nennen“ …).
+
+**BWL** (`bwl.js`, aus BWL-Zusammenfassung und BWL-Fragen): Grundlagen & ökonomisches Prinzip · Unternehmensziele & Zielbeziehungen (mit Marktanteil-Rechnung) · Stakeholder & Shareholder · Umweltanalyse (Five Forces, PESTEL, SWOT) · Gründung, Businessplan & Rechtsform · Organisation & Zentralisierung · Unternehmensführung & Führungsstile · Motivation & Herzberg · Unternehmenskultur & Kompetenzen · Vision, Mission & Strategie.
+
+**Marketing** (`marketing.js`, aus der Marketing-Zusammenfassung): Marketing-Mix & 7 P · Multisensorisches Marketing · Werbekonzept (inkl. Puma-Beispiel) · Produktlebenszyklus · People & Process im Handel · Promotion/Kommunikationspolitik · Absatzmarkt & Akteure (Verkäufer-/Käufermarkt) · Betriebsarten & Transaktionen (C2C … A2A).
+
+**Level-Belohnungen:** Jeder Aufstieg bringt je einen Joker (max. 5 pro Sorte): 💡 **Tipp** blendet bei Auswahlfragen die Hälfte der falschen Antworten aus oder trägt bei Rechenaufgaben einen Wert ein (dann halbe XP); ⏭️ **Überspringen** tauscht die Aufgabe gegen eine neue, ohne Leben oder Serie zu verlieren. Jedes Level braucht 20 XP mehr als das vorige (Level 2 = 100 XP, Level 3 = 220 XP, …); Ränge von Neuling (Level 1) über Profi (10), Meister (20) und Professor (55) bis Legende (Level 100, ~107.000 XP), ausgelegt auf alle 6 Semester, ab Level 5 und 10 je ein Extra-Leben im Boss-Kampf.
+
+**Weitere XP:** gewonnener Boss-Kampf +50 XP (ohne Lebensverlust +100), jede fällige Karteikarte, die bei einer Wiederholung „Gewusst“ ist, +2 XP (neue Karten geben keine), einmaliger Sterne-Bonus pro Thema +25 / +50 / +100 XP für ⭐ / ⭐⭐ / ⭐⭐⭐.
+
+**Weitere XP:** gewonnener Boss-Kampf +50 XP (ohne Lebensverlust +100), jede fällige Karteikarte, die bei einer Wiederholung „Gewusst“ ist, +2 XP (neue Karten geben keine), einmaliger Sterne-Bonus pro Thema +25 / +50 / +100 XP für ⭐ / ⭐⭐ / ⭐⭐⭐.
+
+
+**Fokus-Timer** ⏱️ (Knopf in der Kopfzeile): Dauer selbst einstellen (10–120 Minuten, schnell 25/45/60/90), wer durchzieht, bekommt Bonus-XP: 1 XP pro Minute, ab 25 Minuten 2, ab 45 Minuten 3, ab 60 Minuten 4 (25 Min = 50 XP, 45 Min = 135 XP, 60 Min = 240 XP). Kein Leerlauf-Farmen: Die Zeit läuft nur, solange gelernt wird (Antwort prüfen, Karteikarte bewerten, Video/Podcast läuft); nach 3 Minuten ohne Aktivität hält sie an. Wer den Tab länger als 30 Sekunden verlässt, verliert den Fokus und den Bonus. Neuladen der Seite beendet eine laufende Session. Geschaffte Sessions stehen in `S.fok`, die zuletzt gewählte Dauer in `S.fmin`.
+
+
+## Lernvideos und Podcasts (Gemini Notebook / NotebookLM)
+
+Anleitung, fertige Prompts und eine Quelldatei pro Thema liegen in [`notebooklm/`](notebooklm/ANLEITUNG.md). Fertige Dateien kommen nach `podcast/nlm/<id>.m4a` bzw. `video/<id>.mp4` und werden in `NLM` (`podcast.js`) bzw. `VIDEO` (`index.html`) eingetragen. Dann erscheinen sie wie auf der Mathe-Seite am Thema und auf der Fachseite, und das erste vollständige Anschauen/Anhören gibt XP.
+
+## Aufbau
+
+- `index.html` – Seitengerüst, Design und Spiellogik (aus der Mathe-Seite übernommen).
+- `bwl.js`, `marketing.js` – je ein Fach: Fragenbank (`QB`), Zuordnungs-Generatoren (`G`), Themenliste mit Spickzettel, Erklärung (`lern`) und Klausur-Karteikarten (`karten`), Eintrag `SUBJ.<fach>`.
+- `podcast.js` – Liste der Podcast-Folgen (`NLM`).
+- `notebooklm/` – Anleitung, Prompts, Quellen und `export.js` für Gemini Notebook.
+- `katex/` – KaTeX 0.16.11 für Formeln (MIT-Lizenz).
+
+**Nach jeder Änderung an einer `.js`-Datei** die Zahl hinter `?v=` bei den `<script>`-Zeilen in `index.html` um eins erhöhen, sonst mischt der Browser neue und alte Dateien.
+
+## Online stellen (GitHub Pages)
+
+Settings → Pages → „Deploy from a branch“ → Branch `main`, Ordner `/ (root)` → Save. Nach ein bis zwei Minuten läuft die Seite unter `https://elreqanolo.github.io/bwl-sportmanagement/`.
+
+## Selbsttest
+
+```bash
+npm install
+npx playwright install chromium
+npm test
+```
+
+Läuft auf GitHub automatisch bei jedem Push (`.github/workflows/test.yml`).

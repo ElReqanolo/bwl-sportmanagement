@@ -1,0 +1,92 @@
+// Selbsttest: node selftest.js  (nutzt das vorinstallierte Playwright)
+const {chromium}=require('playwright');
+(async()=>{
+  const b=await chromium.launch(),p=await b.newPage();
+  const errs=[];p.on('pageerror',e=>errs.push(e.message));
+  await p.goto('file://'+__dirname+'/index.html');
+  await p.waitForFunction(()=>window.renderMathInElement,null,{timeout:20000});
+  const res=await p.evaluate(()=>{const bad=[];const d=document.createElement('div');document.body.appendChild(d);
+    for(const k in G)for(let i=0;i<200;i++){const g=G[k]();
+      if(g.fields&&g.fields.some(f=>'a' in f&&(!isFinite(f.a)||!close(f.a,f.a,f.mod))))bad.push(k+': NaN answer');
+      d.innerHTML=g.q+'<hr>'+g.sol;tex(d);
+      const e=d.querySelector('.katex-error');if(e){bad.push(k+': '+e.title+' | '+e.textContent.slice(0,120));break}
+      if(!String(g.sol||'').trim())bad.push(k+': Lösungsweg leer');
+      if(g.choices&&(!(g.correct>=0)||new Set(g.choices).size!==g.choices.length))bad.push(k+': MC kaputt '+g.q.slice(0,80));
+      if(/undefined|NaN/.test(d.textContent))bad.push(k+': undefined/NaN in text '+d.textContent.slice(0,150));}
+    const ALL=Object.values(SUBJ).flatMap(f=>f.topics());
+    ALL.forEach(t=>t.gens.forEach(x=>{if(!G[x])bad.push('unbekannter Generator '+x)}));
+    ALL.map(t=>t.id).forEach((id,i,a)=>{if(a.indexOf(id)!==i)bad.push('Themen-ID doppelt: '+id)});   // S.t ist fächerübergreifend nach ID
+    for(const t of ALL){if(!t.lern)bad.push('Erklärung fehlt: '+t.id)}
+    for(const t of ALL)for(const [k,h] of [['Spickzettel',t.theory],['Formeln',t.formeln||''],['Erklärung',t.lern||'']]){d.innerHTML=h;tex(d);const e=d.querySelector('.katex-error');if(e)bad.push(k+' '+t.id+': '+e.title)}
+    // Tipp-Joker: nie die richtige Antwort ausblenden, eingetragene Werte müssen stimmen
+    for(const f of Object.keys(SUBJ)){S.f=f;for(const t of fach().topics())for(let k=0;k<5;k++){S.tip=5;start(t.id);const g=cur.g;
+      while($('tip')&&S.tip>0)$('tip').click();
+      if(g.choices&&document.querySelector(`.ch[data-i="${g.correct}"]`).disabled)bad.push('Joker blendet richtige Antwort aus: '+t.id);
+      if(g.fields&&!document.querySelector('.fields input:not([readonly])')&&correct(g)!==true)bad.push('Joker trägt falschen Wert ein: '+t.id)}}
+    // Überspringen: neue Aufgabe, Boss-Platz, Leben und Serie bleiben
+    S.f='bwl';S.skip=2;S.streak=4;start(null);{const n=cur.n,l=cur.lives,g=cur.g;$('skp').click();if(cur.n!==n||cur.lives!==l||S.streak!==4||S.skip!==1||cur.g===g)bad.push('Überspringen kaputt')}
+    // Karteikarten: jedes Thema hat Karten, IDs eindeutig, Leitner-Fächer wandern richtig
+    for(const t of ALL){const C=kkCards(t);if(!C.length)bad.push('keine Karteikarten: '+t.id);if(new Set(C.map(c=>c.id)).size!==C.length)bad.push('Karten-ID doppelt: '+t.id);
+      for(const c of C){d.innerHTML=c.f+'<hr>'+c.b;tex(d);const e=d.querySelector('.katex-error');if(e)bad.push('Karteikarte '+t.id+': '+e.title)}}
+    {S.f='marketing';S.kk={};kk();const c=KQ.q[0];$('kkflip').click();$('kkok').click();if(S.kk[c.id][0]!==1||!(S.kk[c.id][1]>Date.now()))bad.push('Karteikarte: Gewusst kaputt');
+     const d=KQ.q[0];$('kkflip').click();document.querySelector('#kkr button').click();if(S.kk[d.id][0]!==0||KQ.q[Math.min(3,KQ.q.length-1)]!==d)bad.push('Karteikarte: Nicht gewusst kaputt');S.kk={}}
+    // Parser
+    const t=[['1,5',1.5],['3/4',.75],['sqrt(2)',Math.SQRT2],['2√3',2*Math.sqrt(3)],['3pi/4',3*Math.PI/4],['-2',-2],['2^3',8],['40.000',40000],['1.234,5',1234.5],['12,5 %',12.5],['0.5',.5],['-1.500',-1500],['2 500 €',2500]];
+    t.forEach(([s,v])=>{if(Math.abs(parseNum(s)-v)>1e-9)bad.push('parse '+s)});
+    if(!isNaN(parseNum('alert(1)')))bad.push('parser accepts code');
+    // Medien: ohne Dateien nichts anzeigen; eingetragene NotebookLM-Folgen und Videos erscheinen an Fach und Thema
+    {S.f='bwl';home();if($('vid')||document.querySelector('audio'))bad.push('Medien ohne Datei angezeigt');
+     VIDEO.bwl='T';VIDEO.b_grund='T';NLM.bwl=[['x','F']];NLM.b_grund=[['y','A'],['z','B']];
+     home();if(!$('vid'))bad.push('Überblicksvideo fehlt auf der Fachseite');if(document.querySelectorAll('audio[src^="podcast/nlm/"]').length!==1)bad.push('Fach-Podcast fehlt auf der Fachseite');
+     lern('b_grund');if(!$('tvid'))bad.push('Themenvideo fehlt in der Erklärung');
+     pod('b_grund');if(document.querySelectorAll('audio[src^="podcast/nlm/"]').length!==2)bad.push('Podcast-Seite kaputt');
+     delete VIDEO.bwl;delete VIDEO.b_grund;delete NLM.bwl;delete NLM.b_grund}
+    // Medien-XP: Vorspulen zählt nicht, ab 90 % echter Wiedergabe einmalig XP
+    {S.m={};const m=document.createElement('audio');m.setAttribute('src','x.m4a');d.after(m);let ct=0;Object.defineProperty(m,'duration',{value:100});Object.defineProperty(m,'currentTime',{get:()=>ct});
+     const tu=t=>{ct=t;m.dispatchEvent(new Event('timeupdate'))},x0=S.xp;
+     tu(0);tu(95);for(let t=95;t<=100;t+=.25)tu(t);if(S.xp!==x0)bad.push('Medien-XP: Vorspulen gibt XP');
+     tu(0);for(let t=0;t<=80;t+=.25)tu(t);if(S.xp!==x0)bad.push('Medien-XP: zu früh vergeben');
+     for(let t=80;t<=90;t+=.25)tu(t);if(S.xp!==x0+10)bad.push('Medien-XP: nach 90 % keine XP');
+     tu(0);for(let t=0;t<=100;t+=.25)tu(t);if(S.xp!==x0+10)bad.push('Medien-XP: doppelt vergeben');m.remove();S.m={};S.xp=x0}
+    // Level-Kurve, Boss-, Sterne- und Karteikarten-Bonus
+    {const x0=S.xp,ck=(xp,l)=>{S.xp=xp;if(lvlOf()!==l)bad.push('Level bei '+xp+' XP: '+lvlOf()+' statt '+l)};ck(0,1);ck(99,1);ck(100,2);ck(219,2);ck(220,3);ck(106920,100);
+     S.xp=0;S.f='marketing';start(null);cur.n=10;next();if(S.xp!==100)bad.push('Boss-Bonus ohne Lebensverlust kaputt: '+S.xp);
+     S.xp=0;start(null);cur.n=10;cur.lives=1;next();if(S.xp!==50)bad.push('Boss-Bonus kaputt: '+S.xp);
+     S.xp=0;start(null);cur.n=10;cur.lives=0;next();if(S.xp!==0)bad.push('Boss verloren gibt Bonus');
+     const id=fach().topics()[0].id,o=S.t[id];S.t[id]={ok:4};S.streak=0;start(id);const g=cur.g;
+     if(g.choices){cur.sel=g.correct;S.xp=0;check();if(S.xp!==10+1+25)bad.push('Sterne-Bonus kaputt: '+S.xp)}S.t[id]=o;
+     S.kk={};kk();const c=KQ.q[0];S.kk[c.id]=[2,Date.now()-1];KQ.q=[c,c];S.xp=0;kkRate(2);if(S.xp!==2)bad.push('Karteikarten-XP fehlen');
+     S.kk={};kkRate(2);if(S.xp!==2)bad.push('neue Karteikarte gibt XP');S.kk={};S.xp=x0}
+    {S.xp=2500;$('rank').click();if(document.querySelectorAll('.rk').length!==RANKS.length||!/Profi/.test(document.querySelector('.rk.me').textContent))bad.push('Rang-Übersicht per Klick kaputt');S.xp=0}
+    // Menü: alle Fächer als Kapitel, Pfeil blättert, Klick auf das aktive Fach öffnet es
+    {S.f='bwl';menu(true);const B=document.querySelectorAll('#menu .mlist button');if(B.length!==Object.keys(SUBJ).length)bad.push('Menü: Fächer fehlen');
+     $('menu').dispatchEvent(new KeyboardEvent('keydown',{key:'ArrowDown',bubbles:true}));document.querySelector('#menu li.on button').click();if(S.f!==Object.keys(SUBJ)[1]||$('menu').classList.contains('out')===false)bad.push('Menü: Fach öffnen kaputt')}
+    // Semester: 6 Reiter, Fächer stehen in Semester 1, leere Semester zeigen „kommt bald“
+    {subjects();if(document.querySelectorAll('.sems [role=tab]').length!==6)bad.push('Semester-Reiter fehlen');if($('sem1').querySelectorAll('.card.topic').length!==Object.keys(SUBJ).length)bad.push('Fächer fehlen in Semester 1');
+     $('semt3').click();if(!$('sem1').hidden||$('sem3').hidden||!$('sem3').querySelector('.soon')||S.sem!==3)bad.push('Semester-Wechsel kaputt');semTab(1)}
+    // Menü kennt die Semester: leeres Semester zeigt „Kommt bald“, zurück zu Semester 1 zeigt die Fächer
+    {S.f='bwl';menu(true);document.querySelector('.msem[data-n="4"]').click();if(!document.querySelector('#menu .soonitem')||S.sem!==4)bad.push('Menü: leeres Semester kaputt');
+     document.querySelector('.msem[data-n="1"]').click();if(document.querySelectorAll('#menu .mlist button').length!==semN(1))bad.push('Menü: Semester-Wechsel kaputt');$('menu').remove();semTab(1)}
+    // Fokus-Timer: Bonus-Stufen, Zeit läuft nur bei Aktivität, Tab-Verlassen bricht ab, Bonus genau einmal
+    {const x0=S.xp,f0=S.fok;[[10,10],[25,50],[45,135],[60,240]].forEach(([m,x])=>{if(foXp(m)!==x)bad.push('Fokus-Bonus '+m+' Min: '+foXp(m))});
+     $('fbtn').click();if(!$('frange'))bad.push('Fokus-Dialog öffnet nicht');document.querySelector('[data-m="25"]').click();$('fgo').click();
+     if(!FO||FO.min!==25||!/run/.test($('fbtn').className))bad.push('Fokus startet nicht');
+     FO.act=Date.now()-200e3;FO.last=Date.now()-1000;let l=FO.left;foTick();if(FO.left!==l||!FO.idle)bad.push('Fokus läuft ohne Aktivität weiter');
+     S.f='marketing';start(fach().topics()[0].id);if(cur.g.choices){cur.sel=0;check()}else{cur.tries++;foAct()}if(Date.now()-FO.act>1000)bad.push('Antwort zählt nicht als Aktivität');
+     FO.last=Date.now()-1000;l=FO.left;foTick();if(!(FO.left<l))bad.push('Fokus läuft trotz Aktivität nicht');
+     S.xp=x0;FO.left=500;FO.last=Date.now()-1000;foTick();if(FO||S.xp!==x0+50)bad.push('Fokus geschafft gibt keinen Bonus: '+(S.xp-x0));foTick();if(S.xp!==x0+50)bad.push('Fokus-Bonus doppelt');
+     focusUi(false);foStart(25);Object.defineProperty(document,'hidden',{configurable:true,get:()=>true});foTick();FO.hid-=31e3;delete document.hidden;foTick();
+     if(FO||S.xp!==x0+50||!/verloren/.test($('focus').textContent))bad.push('Tab verlassen bricht Fokus nicht ab');
+     $('focus').remove();foPaint();S.xp=x0;S.fok=f0}
+    if(!document.querySelector('.intro'))bad.push('Startbildschirm fehlt');
+    return [[...new Set(bad)].slice(0,30),Object.values(SUBJ).flatMap(f=>f.topics()).map(t=>t.id)]});
+  const fs=require('fs');for(const k in await p.evaluate(()=>VIDEO))if(!fs.existsSync(__dirname+'/video/'+k+'.mp4'))errs.push('Video fehlt: video/'+k+'.mp4');
+  const [POD,NLM]=await p.evaluate(()=>[POD,NLM]);
+  for(const id of res[1])if(POD[id]&&!NLM[id]&&!fs.existsSync(__dirname+'/podcast/'+id+'.mp3'))errs.push('MP3 fehlt: podcast/'+id+'.mp3');
+  for(const k in NLM)for(const [f] of NLM[k])if(!fs.existsSync(__dirname+'/podcast/nlm/'+f+'.m4a'))errs.push('M4A fehlt: podcast/nlm/'+f+'.m4a');
+  if(fs.existsSync(__dirname+'/podcast'))for(const f of fs.readdirSync(__dirname+'/podcast'))if(f.endsWith('.mp3')&&!POD[f.slice(0,-4)])errs.push('alte MP3 ohne Skript: '+f);
+  // kaputter Speicherstand darf die Seite nicht leer lassen
+  const p2=await b.newPage();p2.on('pageerror',e=>errs.push('kaputter Speicher: '+e.message));
+  await p2.addInitScript(()=>localStorage.setItem('bwlsm','{kaputt'));await p2.goto('file://'+__dirname+'/index.html');
+  await p2.waitForFunction(()=>document.getElementById('app').children.length>0,null,{timeout:5000}).catch(()=>errs.push('kaputter Speicher: Seite bleibt leer'));
+  console.log(errs.concat(res[0]).join('\n')||'OK');await b.close();process.exit(errs.length+res[0].length?1:0)})();
