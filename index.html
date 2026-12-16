@@ -775,6 +775,7 @@ document.addEventListener('keydown',e=>{const t=e.target.closest&&e.target.close
 const VIDEO={
   // Überblicksvideo je Fach: bwl:'Titel' → Datei video/bwl.mp4 (erscheint auf der Fachseite)
   // Themenvideos: b_grund:'Titel' → Datei video/b_grund.mp4 (erscheint oben in der Erklärung und als Knopf am Thema)
+  bwl:'BWL-Klausur-Guide',marketing:'Klausur-Crashkurs Marketing',
 };
 function home(){if(!SUBJ[S.f])return subjects();cur=null;const F=fach(),T=F.topics(),k=kkStat(T),two=n=>String(n).padStart(2,'0');$('brand').textContent=F.emo+' '+(F.short||F.name)+'-Quest';
   show(`<div class="page"><section class="hero sm"><p class="eyebrow">${F.sem||1}. Semester · ${T.length} Themen</p><h2 class="display">${F.name}</h2><p class="lead">Lies zuerst die <b>Erklärung</b>, dann sammle XP beim <b>Üben</b>. Für ⭐ brauchst du 5 / 15 / 30 richtige Antworten.</p></section>
@@ -895,6 +896,6 @@ addEventListener('pointermove',e=>{const c=e.target.closest&&e.target.closest('.
 </script>
 <script src="bwl.js?v=1"></script>
 <script src="marketing.js?v=1"></script>
-<script src="podcast.js?v=1"></script>
+<script src="podcast.js?v=2"></script>
 </body>
 </html>

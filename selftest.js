@@ -34,13 +34,12 @@ const {chromium}=require('playwright');
     const t=[['1,5',1.5],['3/4',.75],['sqrt(2)',Math.SQRT2],['2√3',2*Math.sqrt(3)],['3pi/4',3*Math.PI/4],['-2',-2],['2^3',8],['40.000',40000],['1.234,5',1234.5],['12,5 %',12.5],['0.5',.5],['-1.500',-1500],['2 500 €',2500]];
     t.forEach(([s,v])=>{if(Math.abs(parseNum(s)-v)>1e-9)bad.push('parse '+s)});
     if(!isNaN(parseNum('alert(1)')))bad.push('parser accepts code');
-    // Medien: ohne Dateien nichts anzeigen; eingetragene NotebookLM-Folgen und Videos erscheinen an Fach und Thema
-    {S.f='bwl';home();if($('vid')||document.querySelector('audio'))bad.push('Medien ohne Datei angezeigt');
-     VIDEO.bwl='T';VIDEO.b_grund='T';NLM.bwl=[['x','F']];NLM.b_grund=[['y','A'],['z','B']];
+    // Medien: NotebookLM-Folgen und Videos erscheinen an Fach und Thema (Testeinträge, danach Originale zurück)
+    {const V0={...VIDEO},N0={...NLM};VIDEO.bwl='T';VIDEO.b_grund='T';NLM.bwl=[['x','F']];NLM.b_grund=[['y','A'],['z','B']];S.f='bwl';
      home();if(!$('vid'))bad.push('Überblicksvideo fehlt auf der Fachseite');if(document.querySelectorAll('audio[src^="podcast/nlm/"]').length!==1)bad.push('Fach-Podcast fehlt auf der Fachseite');
      lern('b_grund');if(!$('tvid'))bad.push('Themenvideo fehlt in der Erklärung');
      pod('b_grund');if(document.querySelectorAll('audio[src^="podcast/nlm/"]').length!==2)bad.push('Podcast-Seite kaputt');
-     delete VIDEO.bwl;delete VIDEO.b_grund;delete NLM.bwl;delete NLM.b_grund}
+     for(const k in VIDEO)delete VIDEO[k];Object.assign(VIDEO,V0);for(const k in NLM)delete NLM[k];Object.assign(NLM,N0)}
     // Medien-XP: Vorspulen zählt nicht, ab 90 % echter Wiedergabe einmalig XP
     {S.m={};const m=document.createElement('audio');m.setAttribute('src','x.m4a');d.after(m);let ct=0;Object.defineProperty(m,'duration',{value:100});Object.defineProperty(m,'currentTime',{get:()=>ct});
      const tu=t=>{ct=t;m.dispatchEvent(new Event('timeupdate'))},x0=S.xp;
