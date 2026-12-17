@@ -53,6 +53,20 @@ Bedrohung durch **neue Anbieter** · Verhandlungsmacht der **Lieferanten** · Ve
 
 Porter = Wettbewerb in der Branche · PESTEL = weiteres Umfeld · Wer Veränderungen früh erkennt, kann die Strategie anpassen.
 
+### 📒 Aus deiner Mitschrift
+
+**2.7 PESTEL auf Deutsch** mit Beispielen aus der Vorlesung:
+
+| **P** Politik | politische Umbrüche, z. B. ein möglicher EU-Austritt mit Währungsproblemen und Zöllen innerhalb der EU |
+|---|---|
+| **E** Wirtschaft | mehr Wirtschaftswachstum → mehr Geld/Kaufkraft |
+| **S** Gesellschaft | Deutschland wird älter; mehr Frauen fördern |
+| **T** Technologie | Rückstand bei KI |
+| **E** Ökologie (Umwelt) | Klimagipfel – Länder können sich nicht einigen |
+| **L** Recht (Gesetze) | gefälschte Markenkleidung (Italien vs. Deutschland); EU-Richtlinien in nationales Recht umsetzen |
+
+**2.8 Chancen & Risiken**: Eine Veränderung kann eine Chance oder ein Risiko darstellen – ein Risiko kann auch eine Chance sein.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Unternehmen sind **offene Systeme**. Was bedeutet das?
@@ -86,3 +100,16 @@ Opportunities und Threats (Chancen und Risiken) kommen aus der Umwelt – extern
 **Frage 7:** Was ist der zentrale Merksatz zur Umweltanalyse?
 
 **Antwort:** **Wer Veränderungen der Umwelt frühzeitig erkennt, kann seine Strategie entsprechend anpassen**
+
+**Frage 8:** Wie lauten die PESTEL-Faktoren auf Deutsch?
+
+**Antwort:** **Politik, Wirtschaft, Gesellschaft, Technologie, Ökologie (Umwelt), Recht (Gesetze)**
+
+**Frage 9:** Eine Veränderung im Umfeld des Unternehmens ist …
+
+**Antwort:** **je nach Sicht eine Chance oder ein Risiko – ein Risiko kann auch eine Chance sein**
+
+**Frage 10:** EU-Richtlinien müssen in nationales Recht umgesetzt werden. Welcher PESTEL-Faktor?
+
+**Antwort:** **Legal (Recht)**
+Es geht um Gesetze und Vorschriften.

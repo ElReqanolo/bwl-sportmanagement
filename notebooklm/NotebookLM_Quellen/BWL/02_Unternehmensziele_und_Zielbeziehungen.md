@@ -37,6 +37,10 @@ a) Erklären Sie an Beispielen drei typische Unternehmensziele. b) Beschreiben u
 **Musterlösung:** a) **Gewinn erzielen**: Ein Fitnessstudio will im nächsten Jahr 200.000 € Gewinn machen. **Marktanteil erhöhen**: Ein Sportartikelhersteller will seinen Anteil am Laufschuhmarkt von 5 % auf 7 % steigern. **Kundenzufriedenheit verbessern**: Ein Verein will die Zufriedenheit seiner Mitglieder in der jährlichen Umfrage steigern.
 b) **Zielharmonie**: Ziele unterstützen sich (bessere Qualität → zufriedenere Kunden). **Zielkonflikt**: Ziele konkurrieren (höhere Löhne vs. niedrigere Kosten/höhere Marge). **Zielneutralität**: Ziele beeinflussen sich kaum (z. B. neues Kantinenessen und Marktanteil im Ausland).
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+**Quantitativ oder qualitativ?** Steht eine Zahl mit Einheit da (Mio. €, %, Stück)? Dann quantitativ. Geht es um Image, Zufriedenheit, Kultur? Dann qualitativ. **Marktpotenzial ≥ Marktvolumen**: Das Potenzial ist das, was **möglich** wäre, das Volumen das, was **tatsächlich** verkauft wird.
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### ❗ Typische Unternehmensziele (1.9)
@@ -56,6 +60,18 @@ Gewinn erzielen · Umsatz steigern · Marktanteile erhöhen · Kosten reduzieren
 **Marktanteil** = eigener Umsatz ÷ Marktvolumen · 100.
 **Triple Bottom Line**: Erfolg ökonomisch, ökologisch und sozial messen (Profit, Planet, People).
 
+### 📒 Aus deiner Mitschrift
+
+**1.9** Ein Ziel beschreibt einen **angestrebten zukünftigen Zustand**. In der Klausur z. B. 3 Ziele nennen.
+**❗ 2.9 Quantitativ vs. qualitativ**
+
+| **quantitativ** – zahlenmäßig messbar | Umsatz von 50 Mio. € · Gewinn von 5 Mio. € · Marktanteil von 15 % · Kosten um 10 % senken |
+|---|---|
+| **qualitativ** – weniger unmittelbar in Geld/Zahlen | Unternehmensimage verbessern · Kundenzufriedenheit steigern · Unternehmenskultur verbessern · Innovationsfähigkeit stärken |
+
+**2.4 Marktbegriffe**: **Marktpotenzial** = maximal mögliche Nachfrage unter bestimmten Bedingungen · **Marktvolumen** = tatsächliche Nachfrage in einem Zeitraum · **Marktanteil** = Anteil eines Unternehmens am Marktvolumen (→ BCG-Matrix), vereinfacht Unternehmensumsatz : Marktvolumen · 100.
+**2.13 Nachhaltigkeit & Triple Bottom Line**: wirtschaftliche, ökologische und soziale Ziele verbinden. **People** = sozial · **Planet** = ökologisch · **Profit** = wirtschaftlich. Nachhaltigkeit heißt **nicht** einfach weniger Gewinn, sondern wirtschaftlichen Erfolg langfristig mit ökologischer und sozialer Verantwortung verbinden.
+
 ## Formeln
 
 | Marktanteil | $\dfrac{\text{eigener Umsatz (Absatz)}}{\text{Marktvolumen}}\cdot 100\,\%$ |
@@ -63,17 +79,17 @@ Gewinn erzielen · Umsatz steigern · Marktanteile erhöhen · Kosten reduzieren
 
 ## Durchgerechnete Beispielaufgaben
 
-**Beispiel 1:** Der Markt für Sportnahrung hat ein Volumen von **10.000.000 €**. Dein Unternehmen setzt **2.800.000 €** um. Wie hoch ist dein Marktanteil (in %)?
+**Beispiel 1:** Der Markt für Sportnahrung hat ein Volumen von **17.500.000 €**. Dein Unternehmen setzt **5.075.000 €** um. Wie hoch ist dein Marktanteil (in %)?
 
-**Ergebnis:** Marktanteil in % = 28
+**Ergebnis:** Marktanteil in % = 29
 
-**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{2.800.000}{10.000.000}\cdot100=28\,\%$$
+**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{5.075.000}{17.500.000}\cdot100=29\,\%$$
 
-**Beispiel 2:** Der Markt für Sportnahrung hat ein Volumen von **19.000.000 €**. Dein Unternehmen setzt **950.000 €** um. Wie hoch ist dein Marktanteil (in %)?
+**Beispiel 2:** Der Markt für Sportnahrung hat ein Volumen von **24.000.000 €**. Dein Unternehmen setzt **6.960.000 €** um. Wie hoch ist dein Marktanteil (in %)?
 
-**Ergebnis:** Marktanteil in % = 5
+**Ergebnis:** Marktanteil in % = 29
 
-**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{950.000}{19.000.000}\cdot100=5\,\%$$
+**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{6.960.000}{24.000.000}\cdot100=29\,\%$$
 
 ## Prüfungsfragen mit Antworten
 
@@ -120,14 +136,54 @@ Höhere Löhne erhöhen die Kosten.
 
 **Antwort:** **Produktqualität verbessern und Kundenzufriedenheit erhöhen**
 
-**Frage 10:** Klausur: Erkläre an Beispielen **3 typische Unternehmensziele**.
+**Frage 10:** Was beschreibt ein **Ziel**?
+
+**Antwort:** **Einen angestrebten zukünftigen Zustand**
+
+**Frage 11:** „Umsatz von 50 Mio. €“, „Marktanteil von 15 %“, „Kosten um 10 % senken“ – welche Art von Zielen?
+
+**Antwort:** **Quantitative Ziele**
+Sie lassen sich zahlenmäßig messen.
+
+**Frage 12:** „Unternehmensimage verbessern“, „Unternehmenskultur verbessern“ – welche Art von Zielen?
+
+**Antwort:** **Qualitative Ziele**
+Lassen sich weniger unmittelbar in Geld oder Zahlen ausdrücken.
+
+**Frage 13:** Was ist das **Marktpotenzial**?
+
+**Antwort:** **Die maximal mögliche Nachfrage nach einem Produkt oder einer Leistung unter bestimmten Bedingungen**
+
+**Frage 14:** Was ist das **Marktvolumen**?
+
+**Antwort:** **Die tatsächliche Nachfrage eines Marktes in einem bestimmten Zeitraum**
+Marktpotenzial ≥ Marktvolumen.
+
+**Frage 15:** Wofür stehen **People, Planet, Profit** in der Triple Bottom Line?
+
+**Antwort:** **People = soziale, Planet = ökologische, Profit = wirtschaftliche Aspekte**
+
+**Frage 16:** Was bedeutet **Nachhaltigkeit** für ein Unternehmen laut Mitschrift?
+
+**Antwort:** **Wirtschaftlichen Erfolg langfristig mit ökologischer und sozialer Verantwortung verbinden**
+Nachhaltigkeit heißt nicht einfach, weniger Gewinn zu machen.
+
+**Frage 17:** Klausur: Erkläre an Beispielen **3 typische Unternehmensziele**.
 
 **Antwort:** z. B. **Gewinn** (Fitnessstudio will 10 % Umsatzrendite), **Marktanteil** (Sportartikelhersteller will von 5 % auf 8 %), **Kundenzufriedenheit** (Verein will die Mitgliederbewertung auf 4,5 Sterne steigern).
 
-**Frage 11:** Klausur: Beschreibe die **3 Zielbeziehungen**.
+**Frage 18:** Klausur: Beschreibe die **3 Zielbeziehungen**.
 
 **Antwort:** **Harmonie**: unterstützen sich (Qualität ↑ → Zufriedenheit ↑). **Konflikt**: konkurrieren (Löhne ↑ vs. Kosten ↓). **Neutralität**: beeinflussen sich nicht.
 
-**Frage 12:** Formel: Marktanteil
+**Frage 19:** Klausur: Unterscheide quantitative und qualitative Ziele mit je einem Beispiel.
+
+**Antwort:** **Quantitativ**: zahlenmäßig messbar, z. B. Umsatz von 50 Mio. €, Marktanteil 15 %. **Qualitativ**: nicht unmittelbar in Zahlen, z. B. Image verbessern, Kundenzufriedenheit steigern.
+
+**Frage 20:** Was ist der Unterschied zwischen Marktpotenzial, Marktvolumen und Marktanteil?
+
+**Antwort:** Potenzial = maximal mögliche Nachfrage · Volumen = tatsächliche Nachfrage im Zeitraum · Anteil = Anteil eines Unternehmens am Marktvolumen.
+
+**Frage 21:** Formel: Marktanteil
 
 **Antwort:** $\dfrac{\text{eigener Umsatz (Absatz)}}{\text{Marktvolumen}}\cdot 100\,\%$

@@ -41,6 +41,10 @@ Gehalt ist bei Herzberg ein **Hygienefaktor**, kein Motivator. Und das Verhältn
 
 Bsp.: Eine Gehaltserhöhung reduziert Unzufriedenheit, garantiert aber keine langfristige Begeisterung.
 
+### 📒 Aus deiner Mitschrift
+
+**5.15 Motivation**: Eine zentrale Aufgabe von Führung ist es, Motivation zu ermöglichen und zu fördern. Motivation = vereinfacht die **Kräfte, die Menschen dazu bewegen, ein bestimmtes Verhalten zu zeigen**. Menschen arbeiten nicht ausschließlich für Geld. **Motivationsfaktoren**: Einkommen · Sicherheit · Anerkennung · interessante Aufgaben · Entwicklungsmöglichkeiten · Selbstständigkeit · Verantwortung · soziale Beziehungen · Sinn.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Was ist **intrinsische Motivation**?
@@ -76,3 +80,16 @@ Gehalt ist ein Hygienefaktor.
 **Frage 7:** In welcher **Reihenfolge** wirken die Faktoren nach Herzberg (laut Skript)?
 
 **Antwort:** **Erst müssen die Hygienefaktoren erfüllt sein, dann wirken die Motivatoren**
+
+**Frage 8:** Was bezeichnet **Motivation** vereinfacht?
+
+**Antwort:** **Die Kräfte, die Menschen dazu bewegen, ein bestimmtes Verhalten zu zeigen**
+Menschen arbeiten nicht ausschließlich für Geld.
+
+**Frage 9:** Was ist eine **zentrale Aufgabe von Führung** in Bezug auf Motivation?
+
+**Antwort:** **Motivation zu ermöglichen und zu fördern**
+
+**Frage 10:** Welche Liste enthält nur **Motivationsfaktoren** aus der Mitschrift?
+
+**Antwort:** **Einkommen, Sicherheit, Anerkennung, interessante Aufgaben, Entwicklung, Selbstständigkeit, Verantwortung, soziale Beziehungen, Sinn**

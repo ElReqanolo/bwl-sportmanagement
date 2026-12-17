@@ -47,6 +47,10 @@ Bsp.: Entlassungen senken die Kosten (Shareholder profitieren), führen aber zu 
 
 Mitarbeiter entlassen → Shareholder: gut (Kostenblock sinkt, Gewinn steigt). Stakeholder: schlecht (Arbeitslosigkeit). **Genossenschaft**: Mitglieder sind Shareholder und Stakeholder zugleich.
 
+### 📒 Aus deiner Mitschrift
+
+**2.12 Interessen**: **Shareholder** (Eigentümer/Anteilseigner) interessieren sich z. B. für Gewinn, **Dividende** (Teil des Gewinns, den eine AG an ihre Aktionäre ausschüttet), Unternehmenswert, langfristige Rendite. **Stakeholder** = alle Gruppen, die Interessen am Unternehmen haben oder von seinen Aktivitäten betroffen sind: Eigentümer, Mitarbeiter, Kunden, Lieferanten, Banken, Staat, Gesellschaft, Kommunen, Medien, Geschäftspartner → der Stakeholder-Ansatz betrachtet Unternehmen umfassender als nur aus Sicht der Eigentümer. In der modernen Unternehmensführung gewinnt die **Stakeholder-Perspektive zunehmend an Bedeutung**. ❗ In der Klausur an einem Beispiel verdeutlichen.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Was sind **Stakeholder**?
@@ -86,6 +90,19 @@ Auch: Kunden, Mitarbeiter, Staat, Banken, Anwohner, Medien.
 
 **Antwort:** **Shareholder besitzen Anteile am Unternehmen; Stakeholder ist jeder, der betroffen ist oder Einfluss hat – also der weitere Begriff**
 
-**Frage 9:** Klausur: a) Definiere Stakeholder und Shareholder. b) Erläutere die beiden Perspektiven an einem Beispiel.
+**Frage 9:** Wofür interessieren sich **Shareholder** typischerweise?
+
+**Antwort:** **Gewinn, Dividende, Unternehmenswert und langfristige Rendite**
+
+**Frage 10:** Was ist eine **Dividende**?
+
+**Antwort:** **Der Teil des Gewinns, den eine Aktiengesellschaft an ihre Aktionäre ausschüttet**
+
+**Frage 11:** Welche Perspektive gewinnt in der modernen Unternehmensführung **zunehmend an Bedeutung**?
+
+**Antwort:** **Die Stakeholder-Perspektive**
+Der Stakeholder-Ansatz betrachtet Unternehmen umfassender als nur aus Sicht der Eigentümer.
+
+**Frage 12:** Klausur: a) Definiere Stakeholder und Shareholder. b) Erläutere die beiden Perspektiven an einem Beispiel.
 
 **Antwort:** a) Stakeholder: betroffen oder Einfluss; Shareholder: Eigentümer/Anteilseigner. b) Bsp. Stellenabbau: Shareholder-Sicht positiv (Kosten ↓, Gewinn ↑), Stakeholder-Sicht negativ (Arbeitslosigkeit, Region, Motivation).

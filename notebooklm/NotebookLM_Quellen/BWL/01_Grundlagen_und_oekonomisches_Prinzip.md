@@ -32,6 +32,10 @@ Erläutern Sie das Minimal- und das Maximalprinzip jeweils an einem Beispiel.
 **Musterlösung:** **Minimalprinzip**: Ein bestimmtes Ziel soll mit möglichst geringem Mitteleinsatz erreicht werden. Bsp.: Ein Unternehmen möchte 10.000 Produkte herstellen und sucht die Produktionsweise mit den geringsten Kosten.
 **Maximalprinzip**: Mit gegebenen Mitteln soll ein möglichst großer Erfolg erzielt werden. Bsp.: Mit einem Marketingbudget von 100.000 € sollen möglichst viele potenzielle Kunden erreicht werden.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Die **sechs Aufgaben eines Unternehmens** (❗) merkst du dir mit „Bedü – Besch – Inno – Wertsch – SteuZ – üb Ri“: Bedürfnisse befriedigen, Beschäftigung schaffen, Innovation, Wertschöpfung, Steuern zahlen, Risiken übernehmen. Bei **BWL vs. VWL** fragst du: Geht es um **ein** Unternehmen (BWL) oder um die **ganze Wirtschaft** (VWL: Inflation, Arbeitslosigkeit, Konjunktur)?
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### BWL
@@ -51,6 +55,17 @@ Güter und Dienstleistungen erstellen und vermarkten · Wertschöpfung schaffen 
 ### Entscheidungen unter Unsicherheit
 
 Die Zukunft (Nachfrage, Wettbewerb, Politik) ist nicht sicher vorhersehbar.
+
+### 📒 Aus deiner Mitschrift
+
+**1.2 Wirtschaften** = knappe Mittel so einsetzen, dass menschliche Bedürfnisse möglichst gut befriedigt werden. Begrenzt sind z. B. **K**apital, **B**eschäftigte, **P**roduktions**k**apazitäten, **Z**eit, **R**ohstoffe, **I**nformationen → deshalb **P**rioritäten setzen.
+**1.4 BWL vs. VWL**
+
+| **BWL** – einzelne wirtschaftliche Einheiten | **VWL** – gesamtwirtschaftliche Zusammenhänge |
+|---|---|
+| einzelnes Unternehmen · Unternehmensentscheidungen · Marketing · Finanzierung · Produktion · Personal · Kosten | Gesamtwirtschaft · Inflation · Arbeitslosigkeit · Wirtschaftswachstum · Geldpolitik · Konjunktur |
+
+**❗ 1.6 Aufgaben eines Unternehmens**: 1 Bedürfnisbefriedigung · 2 Beschäftigung · 3 Innovation · 4 Wertschöpfung · 5 Steuerzahlungen · 6 Übernahme von Risiken. Zentrale Aufgabe: **Güter und Dienstleistungen bereitstellen**.
 
 ## Prüfungsfragen mit Antworten
 
@@ -97,10 +112,43 @@ Das Ziel (10.000 Stück) ist fest, der Mitteleinsatz (Kosten) wird minimiert.
 **Antwort:** **Maximalprinzip**
 Die Mittel (Budget) sind fest, der Erfolg wird maximiert.
 
-**Frage 10:** Klausur: Nenne ein eigenes Beispiel für das **Minimalprinzip**.
+**Frage 10:** Was bedeutet **Wirtschaften**?
+
+**Antwort:** **Knappe Mittel so einsetzen, dass menschliche Bedürfnisse möglichst gut befriedigt werden**
+Weil die Mittel begrenzt sind, müssen Prioritäten gesetzt werden.
+
+**Frage 11:** Welche Ressource ist in einem Unternehmen typischerweise **begrenzt**?
+
+**Antwort:** **Kapital, Beschäftigte, Produktionskapazitäten, Zeit, Rohstoffe und Informationen**
+Merkhilfe aus der Mitschrift: K-B-Pk-Z-R-I → deshalb Prioritäten setzen.
+
+**Frage 12:** Was ist die **zentrale Aufgabe** eines Unternehmens?
+
+**Antwort:** **Güter und Dienstleistungen bereitzustellen**
+
+**Frage 13:** Welche gehört zu den **sechs Aufgaben eines Unternehmens**?
+
+**Antwort:** **Übernahme von Risiken**
+Die sechs: Bedürfnisbefriedigung, Beschäftigung, Innovation, Wertschöpfung, Steuerzahlungen, Übernahme von Risiken.
+
+**Frage 14:** Womit beschäftigt sich die **VWL** (nicht die BWL)?
+
+**Antwort:** **Inflation, Arbeitslosigkeit, Wirtschaftswachstum, Geldpolitik, Konjunktur**
+VWL = gesamtwirtschaftliche Zusammenhänge.
+
+**Frage 15:** Womit beschäftigt sich die **BWL** (nicht die VWL)?
+
+**Antwort:** **Einzelnes Unternehmen: Unternehmensentscheidungen, Marketing, Finanzierung, Produktion, Personal, Kosten**
+BWL = einzelne wirtschaftliche Einheiten.
+
+**Frage 16:** Klausur: Nenne ein eigenes Beispiel für das **Minimalprinzip**.
 
 **Antwort:** z. B.: Ein Verein will eine Sporthalle für 200 Zuschauer bestuhlen und sucht den günstigsten Anbieter. **Ziel fest, Kosten minimal.**
 
-**Frage 11:** Klausur: Nenne ein eigenes Beispiel für das **Maximalprinzip**.
+**Frage 17:** Klausur: Nenne ein eigenes Beispiel für das **Maximalprinzip**.
 
 **Antwort:** z. B.: Mit 50.000 € Sponsoringbudget möglichst viel Reichweite erzielen. **Mittel fest, Erfolg maximal.**
+
+**Frage 18:** Klausur: Nenne die Aufgaben eines Unternehmens.
+
+**Antwort:** Bedürfnisbefriedigung · Beschäftigung · Innovation · Wertschöpfung · Steuerzahlungen · Übernahme von Risiken. Zentrale Aufgabe: Güter und Dienstleistungen bereitstellen.

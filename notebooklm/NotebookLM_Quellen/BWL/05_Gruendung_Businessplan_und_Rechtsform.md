@@ -34,6 +34,10 @@ Erläutern Sie in kurzen Stichworten drei Aspekte eigener Wahl, die ein Gründer
 **Kundenproblem**: zu wenige Plätze, lange Wartezeiten · **Kunden**: sportliche Berufstätige 20–50 · **Umsatz**: Platzmiete, Kurse, Getränke.
 Businessplan: **Markt und Wettbewerb**: zwei Tennisvereine ohne Padel, kein spezialisierter Anbieter · **Marketing und Vertrieb**: Instagram, kostenlose Schnupperstunden, Online-Buchung · **Finanzierung**: 30 % Eigenkapital, Rest Bankkredit und Förderdarlehen.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Typische Falle: „GmbH = der Gesellschafter haftet **nie** persönlich.“ Falsch! Die GmbH haftet grundsätzlich mit ihrem Gesellschaftsvermögen, aber bei eigenen Pflichtverletzungen oder gesetzlichen Sonderregeln kann der Gesellschafter doch persönlich haften. Und merk dir die **zwei Funktionen des Businessplans**: systematisch durchdenken und Kapitalgeber informieren.
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### ❗ Fragen eines Gründers (3.1 – Klausur: 3 Aspekte in Stichworten)
@@ -51,6 +55,13 @@ Das Geschäftsmodell beschreibt, wie Kundennutzen erzeugt und Geld verdient wird
 ### Rechtsform
 
 Fragen: Wer haftet? Wer besitzt? Wie finanziert? Wer entscheidet? Wie wachsen? Beeinflusst Haftung, Finanzierung, Eigentum, Entscheidungswege. **Haftungsbeschränkung**: Haftung nur mit Einlage/Gesellschaftsvermögen (z. B. GmbH, AG), nicht mit Privatvermögen.
+
+### 📒 Aus deiner Mitschrift
+
+**3.1** Unternehmensgründung = aus einer Idee ein **wirtschaftlich tragfähiges Unternehmen** entwickeln → tragfähiges Geschäftsmodell.
+**3.3 Businessplan** beschreibt die wesentlichen wirtschaftlichen und strategischen Grundlagen eines Gründungsvorhabens. Merkhilfe: G-G-P&D-M&W-M&V-O-R-F-U&K-C&R. **Zwei Funktionen**: (1) zwingt die Gründer, das Vorhaben systematisch zu durchdenken · (2) dient externen Kapitalgebern als Informationsgrundlage.
+**3.5 Warum verschiedene Rechtsformen?** Die Rechtsform bestimmt u. a.: wer Eigentümer ist · wer das Unternehmen vertreten kann · wie die Haftung ausgestaltet ist · welche Kapitalanforderungen bestehen · wie Entscheidungen getroffen werden · welche organisatorischen und rechtlichen Anforderungen gelten → **wichtige Gründungsentscheidung**.
+**3.15 Haftungsbeschränkung ist kein Freibrief**: Eine GmbH schützt grundsätzlich das Privatvermögen der Gesellschafter vor normalen Gesellschaftsschulden. Persönliche Haftung kann aber entstehen, z. B. durch eigene Pflichtverletzungen oder gesetzliche Sonderregelungen. Richtig ist: Die GmbH haftet grundsätzlich mit ihrem Gesellschaftsvermögen; persönliche Haftungsrisiken können unter bestimmten Voraussetzungen bestehen.
 
 ## Prüfungsfragen mit Antworten
 
@@ -93,6 +104,32 @@ Weitere: Wer besitzt das Unternehmen? Wie soll es wachsen?
 **Antwort:** **Welches Kundenproblem wird gelöst?**
 Weitere: Wer sind die Kunden? Welche Leistung? Warum gerade wir? Wie Umsatz? Welche Kosten? Welche Wettbewerber? Welche Ressourcen?
 
-**Frage 9:** Klausur: Nenne in Stichworten 3 Aspekte, die ein Gründer beantworten muss – und konkretisiere 3–4 Punkte des Businessplans an einer eigenen Idee.
+**Frage 9:** Was bedeutet **Unternehmensgründung**?
+
+**Antwort:** **Aus einer Idee ein wirtschaftlich tragfähiges Unternehmen entwickeln (mit tragfähigem Geschäftsmodell)**
+
+**Frage 10:** Welche **zwei Funktionen** erfüllt der Businessplan laut Mitschrift?
+
+**Antwort:** **Er zwingt die Gründer, das Vorhaben systematisch zu durchdenken, und dient externen Kapitalgebern als Informationsgrundlage**
+
+**Frage 11:** Was bestimmt die **Rechtsform** unter anderem?
+
+**Antwort:** **Wer Eigentümer ist, wer vertreten kann, wie gehaftet wird, welche Kapitalanforderungen gelten, wie entschieden wird**
+Darum ist die Wahl der Rechtsform eine wichtige Gründungsentscheidung.
+
+**Frage 12:** „Bei einer GmbH haftet der Gesellschafter niemals persönlich.“ Stimmt das?
+
+**Antwort:** **Nein – grundsätzlich haftet die GmbH mit ihrem Gesellschaftsvermögen, persönliche Haftungsrisiken können aber bestehen (z. B. eigene Pflichtverletzungen, gesetzliche Sonderregeln)**
+„Haftungsbeschränkung ist kein Freibrief.“
+
+**Frage 13:** Klausur: Nenne in Stichworten 3 Aspekte, die ein Gründer beantworten muss – und konkretisiere 3–4 Punkte des Businessplans an einer eigenen Idee.
 
 **Antwort:** Bsp. Idee „Padel-Halle“: **Kundenproblem**: zu wenige Padel-Plätze in der Stadt · **Kunden**: Sportbegeisterte 20–50 · **Umsatz**: Platzmiete + Kurse. Businessplan: **Markt & Wettbewerb** (2 Tennisclubs ohne Padel), **Marketing** (Instagram, Schnupperkurse), **Rechtsform** (GmbH wegen Haftungsbeschränkung), **Finanzierung** (Eigenkapital + Bankkredit).
+
+**Frage 14:** Klausur: Welche zwei Funktionen erfüllt ein Businessplan?
+
+**Antwort:** (1) Er zwingt die Gründer, ihr Vorhaben systematisch zu durchdenken. (2) Er dient externen Kapitalgebern als Informationsgrundlage.
+
+**Frage 15:** Was bestimmt die Rechtsform?
+
+**Antwort:** Wer Eigentümer ist, wer vertreten kann, wie gehaftet wird, welche Kapitalanforderungen gelten, wie entschieden wird und welche organisatorischen/rechtlichen Anforderungen gelten.

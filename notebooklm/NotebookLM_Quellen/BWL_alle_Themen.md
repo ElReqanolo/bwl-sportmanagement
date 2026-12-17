@@ -32,6 +32,10 @@ Erläutern Sie das Minimal- und das Maximalprinzip jeweils an einem Beispiel.
 **Musterlösung:** **Minimalprinzip**: Ein bestimmtes Ziel soll mit möglichst geringem Mitteleinsatz erreicht werden. Bsp.: Ein Unternehmen möchte 10.000 Produkte herstellen und sucht die Produktionsweise mit den geringsten Kosten.
 **Maximalprinzip**: Mit gegebenen Mitteln soll ein möglichst großer Erfolg erzielt werden. Bsp.: Mit einem Marketingbudget von 100.000 € sollen möglichst viele potenzielle Kunden erreicht werden.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Die **sechs Aufgaben eines Unternehmens** (❗) merkst du dir mit „Bedü – Besch – Inno – Wertsch – SteuZ – üb Ri“: Bedürfnisse befriedigen, Beschäftigung schaffen, Innovation, Wertschöpfung, Steuern zahlen, Risiken übernehmen. Bei **BWL vs. VWL** fragst du: Geht es um **ein** Unternehmen (BWL) oder um die **ganze Wirtschaft** (VWL: Inflation, Arbeitslosigkeit, Konjunktur)?
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### BWL
@@ -51,6 +55,17 @@ Güter und Dienstleistungen erstellen und vermarkten · Wertschöpfung schaffen 
 ### Entscheidungen unter Unsicherheit
 
 Die Zukunft (Nachfrage, Wettbewerb, Politik) ist nicht sicher vorhersehbar.
+
+### 📒 Aus deiner Mitschrift
+
+**1.2 Wirtschaften** = knappe Mittel so einsetzen, dass menschliche Bedürfnisse möglichst gut befriedigt werden. Begrenzt sind z. B. **K**apital, **B**eschäftigte, **P**roduktions**k**apazitäten, **Z**eit, **R**ohstoffe, **I**nformationen → deshalb **P**rioritäten setzen.
+**1.4 BWL vs. VWL**
+
+| **BWL** – einzelne wirtschaftliche Einheiten | **VWL** – gesamtwirtschaftliche Zusammenhänge |
+|---|---|
+| einzelnes Unternehmen · Unternehmensentscheidungen · Marketing · Finanzierung · Produktion · Personal · Kosten | Gesamtwirtschaft · Inflation · Arbeitslosigkeit · Wirtschaftswachstum · Geldpolitik · Konjunktur |
+
+**❗ 1.6 Aufgaben eines Unternehmens**: 1 Bedürfnisbefriedigung · 2 Beschäftigung · 3 Innovation · 4 Wertschöpfung · 5 Steuerzahlungen · 6 Übernahme von Risiken. Zentrale Aufgabe: **Güter und Dienstleistungen bereitstellen**.
 
 ## Prüfungsfragen mit Antworten
 
@@ -97,13 +112,46 @@ Das Ziel (10.000 Stück) ist fest, der Mitteleinsatz (Kosten) wird minimiert.
 **Antwort:** **Maximalprinzip**
 Die Mittel (Budget) sind fest, der Erfolg wird maximiert.
 
-**Frage 10:** Klausur: Nenne ein eigenes Beispiel für das **Minimalprinzip**.
+**Frage 10:** Was bedeutet **Wirtschaften**?
+
+**Antwort:** **Knappe Mittel so einsetzen, dass menschliche Bedürfnisse möglichst gut befriedigt werden**
+Weil die Mittel begrenzt sind, müssen Prioritäten gesetzt werden.
+
+**Frage 11:** Welche Ressource ist in einem Unternehmen typischerweise **begrenzt**?
+
+**Antwort:** **Kapital, Beschäftigte, Produktionskapazitäten, Zeit, Rohstoffe und Informationen**
+Merkhilfe aus der Mitschrift: K-B-Pk-Z-R-I → deshalb Prioritäten setzen.
+
+**Frage 12:** Was ist die **zentrale Aufgabe** eines Unternehmens?
+
+**Antwort:** **Güter und Dienstleistungen bereitzustellen**
+
+**Frage 13:** Welche gehört zu den **sechs Aufgaben eines Unternehmens**?
+
+**Antwort:** **Übernahme von Risiken**
+Die sechs: Bedürfnisbefriedigung, Beschäftigung, Innovation, Wertschöpfung, Steuerzahlungen, Übernahme von Risiken.
+
+**Frage 14:** Womit beschäftigt sich die **VWL** (nicht die BWL)?
+
+**Antwort:** **Inflation, Arbeitslosigkeit, Wirtschaftswachstum, Geldpolitik, Konjunktur**
+VWL = gesamtwirtschaftliche Zusammenhänge.
+
+**Frage 15:** Womit beschäftigt sich die **BWL** (nicht die VWL)?
+
+**Antwort:** **Einzelnes Unternehmen: Unternehmensentscheidungen, Marketing, Finanzierung, Produktion, Personal, Kosten**
+BWL = einzelne wirtschaftliche Einheiten.
+
+**Frage 16:** Klausur: Nenne ein eigenes Beispiel für das **Minimalprinzip**.
 
 **Antwort:** z. B.: Ein Verein will eine Sporthalle für 200 Zuschauer bestuhlen und sucht den günstigsten Anbieter. **Ziel fest, Kosten minimal.**
 
-**Frage 11:** Klausur: Nenne ein eigenes Beispiel für das **Maximalprinzip**.
+**Frage 17:** Klausur: Nenne ein eigenes Beispiel für das **Maximalprinzip**.
 
 **Antwort:** z. B.: Mit 50.000 € Sponsoringbudget möglichst viel Reichweite erzielen. **Mittel fest, Erfolg maximal.**
+
+**Frage 18:** Klausur: Nenne die Aufgaben eines Unternehmens.
+
+**Antwort:** Bedürfnisbefriedigung · Beschäftigung · Innovation · Wertschöpfung · Steuerzahlungen · Übernahme von Risiken. Zentrale Aufgabe: Güter und Dienstleistungen bereitstellen.
 
 
 ---
@@ -147,6 +195,10 @@ a) Erklären Sie an Beispielen drei typische Unternehmensziele. b) Beschreiben u
 **Musterlösung:** a) **Gewinn erzielen**: Ein Fitnessstudio will im nächsten Jahr 200.000 € Gewinn machen. **Marktanteil erhöhen**: Ein Sportartikelhersteller will seinen Anteil am Laufschuhmarkt von 5 % auf 7 % steigern. **Kundenzufriedenheit verbessern**: Ein Verein will die Zufriedenheit seiner Mitglieder in der jährlichen Umfrage steigern.
 b) **Zielharmonie**: Ziele unterstützen sich (bessere Qualität → zufriedenere Kunden). **Zielkonflikt**: Ziele konkurrieren (höhere Löhne vs. niedrigere Kosten/höhere Marge). **Zielneutralität**: Ziele beeinflussen sich kaum (z. B. neues Kantinenessen und Marktanteil im Ausland).
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+**Quantitativ oder qualitativ?** Steht eine Zahl mit Einheit da (Mio. €, %, Stück)? Dann quantitativ. Geht es um Image, Zufriedenheit, Kultur? Dann qualitativ. **Marktpotenzial ≥ Marktvolumen**: Das Potenzial ist das, was **möglich** wäre, das Volumen das, was **tatsächlich** verkauft wird.
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### ❗ Typische Unternehmensziele (1.9)
@@ -166,6 +218,18 @@ Gewinn erzielen · Umsatz steigern · Marktanteile erhöhen · Kosten reduzieren
 **Marktanteil** = eigener Umsatz ÷ Marktvolumen · 100.
 **Triple Bottom Line**: Erfolg ökonomisch, ökologisch und sozial messen (Profit, Planet, People).
 
+### 📒 Aus deiner Mitschrift
+
+**1.9** Ein Ziel beschreibt einen **angestrebten zukünftigen Zustand**. In der Klausur z. B. 3 Ziele nennen.
+**❗ 2.9 Quantitativ vs. qualitativ**
+
+| **quantitativ** – zahlenmäßig messbar | Umsatz von 50 Mio. € · Gewinn von 5 Mio. € · Marktanteil von 15 % · Kosten um 10 % senken |
+|---|---|
+| **qualitativ** – weniger unmittelbar in Geld/Zahlen | Unternehmensimage verbessern · Kundenzufriedenheit steigern · Unternehmenskultur verbessern · Innovationsfähigkeit stärken |
+
+**2.4 Marktbegriffe**: **Marktpotenzial** = maximal mögliche Nachfrage unter bestimmten Bedingungen · **Marktvolumen** = tatsächliche Nachfrage in einem Zeitraum · **Marktanteil** = Anteil eines Unternehmens am Marktvolumen (→ BCG-Matrix), vereinfacht Unternehmensumsatz : Marktvolumen · 100.
+**2.13 Nachhaltigkeit & Triple Bottom Line**: wirtschaftliche, ökologische und soziale Ziele verbinden. **People** = sozial · **Planet** = ökologisch · **Profit** = wirtschaftlich. Nachhaltigkeit heißt **nicht** einfach weniger Gewinn, sondern wirtschaftlichen Erfolg langfristig mit ökologischer und sozialer Verantwortung verbinden.
+
 ## Formeln
 
 | Marktanteil | $\dfrac{\text{eigener Umsatz (Absatz)}}{\text{Marktvolumen}}\cdot 100\,\%$ |
@@ -173,17 +237,17 @@ Gewinn erzielen · Umsatz steigern · Marktanteile erhöhen · Kosten reduzieren
 
 ## Durchgerechnete Beispielaufgaben
 
-**Beispiel 1:** Der Markt für Sportnahrung hat ein Volumen von **10.000.000 €**. Dein Unternehmen setzt **2.800.000 €** um. Wie hoch ist dein Marktanteil (in %)?
+**Beispiel 1:** Der Markt für Sportnahrung hat ein Volumen von **17.500.000 €**. Dein Unternehmen setzt **5.075.000 €** um. Wie hoch ist dein Marktanteil (in %)?
 
-**Ergebnis:** Marktanteil in % = 28
+**Ergebnis:** Marktanteil in % = 29
 
-**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{2.800.000}{10.000.000}\cdot100=28\,\%$$
+**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{5.075.000}{17.500.000}\cdot100=29\,\%$$
 
-**Beispiel 2:** Der Markt für Sportnahrung hat ein Volumen von **19.000.000 €**. Dein Unternehmen setzt **950.000 €** um. Wie hoch ist dein Marktanteil (in %)?
+**Beispiel 2:** Der Markt für Sportnahrung hat ein Volumen von **24.000.000 €**. Dein Unternehmen setzt **6.960.000 €** um. Wie hoch ist dein Marktanteil (in %)?
 
-**Ergebnis:** Marktanteil in % = 5
+**Ergebnis:** Marktanteil in % = 29
 
-**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{950.000}{19.000.000}\cdot100=5\,\%$$
+**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{6.960.000}{24.000.000}\cdot100=29\,\%$$
 
 ## Prüfungsfragen mit Antworten
 
@@ -230,15 +294,55 @@ Höhere Löhne erhöhen die Kosten.
 
 **Antwort:** **Produktqualität verbessern und Kundenzufriedenheit erhöhen**
 
-**Frage 10:** Klausur: Erkläre an Beispielen **3 typische Unternehmensziele**.
+**Frage 10:** Was beschreibt ein **Ziel**?
+
+**Antwort:** **Einen angestrebten zukünftigen Zustand**
+
+**Frage 11:** „Umsatz von 50 Mio. €“, „Marktanteil von 15 %“, „Kosten um 10 % senken“ – welche Art von Zielen?
+
+**Antwort:** **Quantitative Ziele**
+Sie lassen sich zahlenmäßig messen.
+
+**Frage 12:** „Unternehmensimage verbessern“, „Unternehmenskultur verbessern“ – welche Art von Zielen?
+
+**Antwort:** **Qualitative Ziele**
+Lassen sich weniger unmittelbar in Geld oder Zahlen ausdrücken.
+
+**Frage 13:** Was ist das **Marktpotenzial**?
+
+**Antwort:** **Die maximal mögliche Nachfrage nach einem Produkt oder einer Leistung unter bestimmten Bedingungen**
+
+**Frage 14:** Was ist das **Marktvolumen**?
+
+**Antwort:** **Die tatsächliche Nachfrage eines Marktes in einem bestimmten Zeitraum**
+Marktpotenzial ≥ Marktvolumen.
+
+**Frage 15:** Wofür stehen **People, Planet, Profit** in der Triple Bottom Line?
+
+**Antwort:** **People = soziale, Planet = ökologische, Profit = wirtschaftliche Aspekte**
+
+**Frage 16:** Was bedeutet **Nachhaltigkeit** für ein Unternehmen laut Mitschrift?
+
+**Antwort:** **Wirtschaftlichen Erfolg langfristig mit ökologischer und sozialer Verantwortung verbinden**
+Nachhaltigkeit heißt nicht einfach, weniger Gewinn zu machen.
+
+**Frage 17:** Klausur: Erkläre an Beispielen **3 typische Unternehmensziele**.
 
 **Antwort:** z. B. **Gewinn** (Fitnessstudio will 10 % Umsatzrendite), **Marktanteil** (Sportartikelhersteller will von 5 % auf 8 %), **Kundenzufriedenheit** (Verein will die Mitgliederbewertung auf 4,5 Sterne steigern).
 
-**Frage 11:** Klausur: Beschreibe die **3 Zielbeziehungen**.
+**Frage 18:** Klausur: Beschreibe die **3 Zielbeziehungen**.
 
 **Antwort:** **Harmonie**: unterstützen sich (Qualität ↑ → Zufriedenheit ↑). **Konflikt**: konkurrieren (Löhne ↑ vs. Kosten ↓). **Neutralität**: beeinflussen sich nicht.
 
-**Frage 12:** Formel: Marktanteil
+**Frage 19:** Klausur: Unterscheide quantitative und qualitative Ziele mit je einem Beispiel.
+
+**Antwort:** **Quantitativ**: zahlenmäßig messbar, z. B. Umsatz von 50 Mio. €, Marktanteil 15 %. **Qualitativ**: nicht unmittelbar in Zahlen, z. B. Image verbessern, Kundenzufriedenheit steigern.
+
+**Frage 20:** Was ist der Unterschied zwischen Marktpotenzial, Marktvolumen und Marktanteil?
+
+**Antwort:** Potenzial = maximal mögliche Nachfrage · Volumen = tatsächliche Nachfrage im Zeitraum · Anteil = Anteil eines Unternehmens am Marktvolumen.
+
+**Frage 21:** Formel: Marktanteil
 
 **Antwort:** $\dfrac{\text{eigener Umsatz (Absatz)}}{\text{Marktvolumen}}\cdot 100\,\%$
 
@@ -294,6 +398,10 @@ Bsp.: Entlassungen senken die Kosten (Shareholder profitieren), führen aber zu 
 
 Mitarbeiter entlassen → Shareholder: gut (Kostenblock sinkt, Gewinn steigt). Stakeholder: schlecht (Arbeitslosigkeit). **Genossenschaft**: Mitglieder sind Shareholder und Stakeholder zugleich.
 
+### 📒 Aus deiner Mitschrift
+
+**2.12 Interessen**: **Shareholder** (Eigentümer/Anteilseigner) interessieren sich z. B. für Gewinn, **Dividende** (Teil des Gewinns, den eine AG an ihre Aktionäre ausschüttet), Unternehmenswert, langfristige Rendite. **Stakeholder** = alle Gruppen, die Interessen am Unternehmen haben oder von seinen Aktivitäten betroffen sind: Eigentümer, Mitarbeiter, Kunden, Lieferanten, Banken, Staat, Gesellschaft, Kommunen, Medien, Geschäftspartner → der Stakeholder-Ansatz betrachtet Unternehmen umfassender als nur aus Sicht der Eigentümer. In der modernen Unternehmensführung gewinnt die **Stakeholder-Perspektive zunehmend an Bedeutung**. ❗ In der Klausur an einem Beispiel verdeutlichen.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Was sind **Stakeholder**?
@@ -333,7 +441,20 @@ Auch: Kunden, Mitarbeiter, Staat, Banken, Anwohner, Medien.
 
 **Antwort:** **Shareholder besitzen Anteile am Unternehmen; Stakeholder ist jeder, der betroffen ist oder Einfluss hat – also der weitere Begriff**
 
-**Frage 9:** Klausur: a) Definiere Stakeholder und Shareholder. b) Erläutere die beiden Perspektiven an einem Beispiel.
+**Frage 9:** Wofür interessieren sich **Shareholder** typischerweise?
+
+**Antwort:** **Gewinn, Dividende, Unternehmenswert und langfristige Rendite**
+
+**Frage 10:** Was ist eine **Dividende**?
+
+**Antwort:** **Der Teil des Gewinns, den eine Aktiengesellschaft an ihre Aktionäre ausschüttet**
+
+**Frage 11:** Welche Perspektive gewinnt in der modernen Unternehmensführung **zunehmend an Bedeutung**?
+
+**Antwort:** **Die Stakeholder-Perspektive**
+Der Stakeholder-Ansatz betrachtet Unternehmen umfassender als nur aus Sicht der Eigentümer.
+
+**Frage 12:** Klausur: a) Definiere Stakeholder und Shareholder. b) Erläutere die beiden Perspektiven an einem Beispiel.
 
 **Antwort:** a) Stakeholder: betroffen oder Einfluss; Shareholder: Eigentümer/Anteilseigner. b) Bsp. Stellenabbau: Shareholder-Sicht positiv (Kosten ↓, Gewinn ↑), Stakeholder-Sicht negativ (Arbeitslosigkeit, Region, Motivation).
 
@@ -395,6 +516,20 @@ Bedrohung durch **neue Anbieter** · Verhandlungsmacht der **Lieferanten** · Ve
 
 Porter = Wettbewerb in der Branche · PESTEL = weiteres Umfeld · Wer Veränderungen früh erkennt, kann die Strategie anpassen.
 
+### 📒 Aus deiner Mitschrift
+
+**2.7 PESTEL auf Deutsch** mit Beispielen aus der Vorlesung:
+
+| **P** Politik | politische Umbrüche, z. B. ein möglicher EU-Austritt mit Währungsproblemen und Zöllen innerhalb der EU |
+|---|---|
+| **E** Wirtschaft | mehr Wirtschaftswachstum → mehr Geld/Kaufkraft |
+| **S** Gesellschaft | Deutschland wird älter; mehr Frauen fördern |
+| **T** Technologie | Rückstand bei KI |
+| **E** Ökologie (Umwelt) | Klimagipfel – Länder können sich nicht einigen |
+| **L** Recht (Gesetze) | gefälschte Markenkleidung (Italien vs. Deutschland); EU-Richtlinien in nationales Recht umsetzen |
+
+**2.8 Chancen & Risiken**: Eine Veränderung kann eine Chance oder ein Risiko darstellen – ein Risiko kann auch eine Chance sein.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Unternehmen sind **offene Systeme**. Was bedeutet das?
@@ -428,6 +563,19 @@ Opportunities und Threats (Chancen und Risiken) kommen aus der Umwelt – extern
 **Frage 7:** Was ist der zentrale Merksatz zur Umweltanalyse?
 
 **Antwort:** **Wer Veränderungen der Umwelt frühzeitig erkennt, kann seine Strategie entsprechend anpassen**
+
+**Frage 8:** Wie lauten die PESTEL-Faktoren auf Deutsch?
+
+**Antwort:** **Politik, Wirtschaft, Gesellschaft, Technologie, Ökologie (Umwelt), Recht (Gesetze)**
+
+**Frage 9:** Eine Veränderung im Umfeld des Unternehmens ist …
+
+**Antwort:** **je nach Sicht eine Chance oder ein Risiko – ein Risiko kann auch eine Chance sein**
+
+**Frage 10:** EU-Richtlinien müssen in nationales Recht umgesetzt werden. Welcher PESTEL-Faktor?
+
+**Antwort:** **Legal (Recht)**
+Es geht um Gesetze und Vorschriften.
 
 
 ---
@@ -468,6 +616,10 @@ Erläutern Sie in kurzen Stichworten drei Aspekte eigener Wahl, die ein Gründer
 **Kundenproblem**: zu wenige Plätze, lange Wartezeiten · **Kunden**: sportliche Berufstätige 20–50 · **Umsatz**: Platzmiete, Kurse, Getränke.
 Businessplan: **Markt und Wettbewerb**: zwei Tennisvereine ohne Padel, kein spezialisierter Anbieter · **Marketing und Vertrieb**: Instagram, kostenlose Schnupperstunden, Online-Buchung · **Finanzierung**: 30 % Eigenkapital, Rest Bankkredit und Förderdarlehen.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Typische Falle: „GmbH = der Gesellschafter haftet **nie** persönlich.“ Falsch! Die GmbH haftet grundsätzlich mit ihrem Gesellschaftsvermögen, aber bei eigenen Pflichtverletzungen oder gesetzlichen Sonderregeln kann der Gesellschafter doch persönlich haften. Und merk dir die **zwei Funktionen des Businessplans**: systematisch durchdenken und Kapitalgeber informieren.
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### ❗ Fragen eines Gründers (3.1 – Klausur: 3 Aspekte in Stichworten)
@@ -485,6 +637,13 @@ Das Geschäftsmodell beschreibt, wie Kundennutzen erzeugt und Geld verdient wird
 ### Rechtsform
 
 Fragen: Wer haftet? Wer besitzt? Wie finanziert? Wer entscheidet? Wie wachsen? Beeinflusst Haftung, Finanzierung, Eigentum, Entscheidungswege. **Haftungsbeschränkung**: Haftung nur mit Einlage/Gesellschaftsvermögen (z. B. GmbH, AG), nicht mit Privatvermögen.
+
+### 📒 Aus deiner Mitschrift
+
+**3.1** Unternehmensgründung = aus einer Idee ein **wirtschaftlich tragfähiges Unternehmen** entwickeln → tragfähiges Geschäftsmodell.
+**3.3 Businessplan** beschreibt die wesentlichen wirtschaftlichen und strategischen Grundlagen eines Gründungsvorhabens. Merkhilfe: G-G-P&D-M&W-M&V-O-R-F-U&K-C&R. **Zwei Funktionen**: (1) zwingt die Gründer, das Vorhaben systematisch zu durchdenken · (2) dient externen Kapitalgebern als Informationsgrundlage.
+**3.5 Warum verschiedene Rechtsformen?** Die Rechtsform bestimmt u. a.: wer Eigentümer ist · wer das Unternehmen vertreten kann · wie die Haftung ausgestaltet ist · welche Kapitalanforderungen bestehen · wie Entscheidungen getroffen werden · welche organisatorischen und rechtlichen Anforderungen gelten → **wichtige Gründungsentscheidung**.
+**3.15 Haftungsbeschränkung ist kein Freibrief**: Eine GmbH schützt grundsätzlich das Privatvermögen der Gesellschafter vor normalen Gesellschaftsschulden. Persönliche Haftung kann aber entstehen, z. B. durch eigene Pflichtverletzungen oder gesetzliche Sonderregelungen. Richtig ist: Die GmbH haftet grundsätzlich mit ihrem Gesellschaftsvermögen; persönliche Haftungsrisiken können unter bestimmten Voraussetzungen bestehen.
 
 ## Prüfungsfragen mit Antworten
 
@@ -527,9 +686,35 @@ Weitere: Wer besitzt das Unternehmen? Wie soll es wachsen?
 **Antwort:** **Welches Kundenproblem wird gelöst?**
 Weitere: Wer sind die Kunden? Welche Leistung? Warum gerade wir? Wie Umsatz? Welche Kosten? Welche Wettbewerber? Welche Ressourcen?
 
-**Frage 9:** Klausur: Nenne in Stichworten 3 Aspekte, die ein Gründer beantworten muss – und konkretisiere 3–4 Punkte des Businessplans an einer eigenen Idee.
+**Frage 9:** Was bedeutet **Unternehmensgründung**?
+
+**Antwort:** **Aus einer Idee ein wirtschaftlich tragfähiges Unternehmen entwickeln (mit tragfähigem Geschäftsmodell)**
+
+**Frage 10:** Welche **zwei Funktionen** erfüllt der Businessplan laut Mitschrift?
+
+**Antwort:** **Er zwingt die Gründer, das Vorhaben systematisch zu durchdenken, und dient externen Kapitalgebern als Informationsgrundlage**
+
+**Frage 11:** Was bestimmt die **Rechtsform** unter anderem?
+
+**Antwort:** **Wer Eigentümer ist, wer vertreten kann, wie gehaftet wird, welche Kapitalanforderungen gelten, wie entschieden wird**
+Darum ist die Wahl der Rechtsform eine wichtige Gründungsentscheidung.
+
+**Frage 12:** „Bei einer GmbH haftet der Gesellschafter niemals persönlich.“ Stimmt das?
+
+**Antwort:** **Nein – grundsätzlich haftet die GmbH mit ihrem Gesellschaftsvermögen, persönliche Haftungsrisiken können aber bestehen (z. B. eigene Pflichtverletzungen, gesetzliche Sonderregeln)**
+„Haftungsbeschränkung ist kein Freibrief.“
+
+**Frage 13:** Klausur: Nenne in Stichworten 3 Aspekte, die ein Gründer beantworten muss – und konkretisiere 3–4 Punkte des Businessplans an einer eigenen Idee.
 
 **Antwort:** Bsp. Idee „Padel-Halle“: **Kundenproblem**: zu wenige Padel-Plätze in der Stadt · **Kunden**: Sportbegeisterte 20–50 · **Umsatz**: Platzmiete + Kurse. Businessplan: **Markt & Wettbewerb** (2 Tennisclubs ohne Padel), **Marketing** (Instagram, Schnupperkurse), **Rechtsform** (GmbH wegen Haftungsbeschränkung), **Finanzierung** (Eigenkapital + Bankkredit).
+
+**Frage 14:** Klausur: Welche zwei Funktionen erfüllt ein Businessplan?
+
+**Antwort:** (1) Er zwingt die Gründer, ihr Vorhaben systematisch zu durchdenken. (2) Er dient externen Kapitalgebern als Informationsgrundlage.
+
+**Frage 15:** Was bestimmt die Rechtsform?
+
+**Antwort:** Wer Eigentümer ist, wer vertreten kann, wie gehaftet wird, welche Kapitalanforderungen gelten, wie entschieden wird und welche organisatorischen/rechtlichen Anforderungen gelten.
 
 
 ---
@@ -570,6 +755,10 @@ Erläutern Sie Zentralisierung und Dezentralisierung und nennen Sie jeweils Vor-
 **Musterlösung:** **Zentralisierung**: Entscheidungen fallen überwiegend auf höheren Hierarchieebenen (Bsp.: Die Zentrale entscheidet über fast alle Investitionen). Vorteile: einheitliche Entscheidungen, bessere Kontrolle, Expertenwissen. Nachteile: langsamer, weniger Eigenverantwortung, Entfernung vom Kunden.
 **Dezentralisierung**: Entscheidungen werden auf niedrigere Ebenen verlagert (Bsp.: Der Filialleiter entscheidet selbst über bestimmte Investitionen). Vorteile: schneller, mehr Eigenverantwortung, Kundennähe. Nachteile: uneinheitliche Entscheidungen, Kontrollaufwand, Doppelarbeit.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Die zwei Kurzformeln reichen, um jede Frage zuzuordnen: **Aufbau = „Wer macht was?“** (Stellen, Abteilungen, Unterstellung, Verantwortung) und **Ablauf = „Wie läuft es ab?“** (Reihenfolge, Informationen, Dauer, Schnittstellen).
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### Aufbau vs. Ablauf
@@ -591,6 +780,15 @@ Klassisch: Einlinien-, Mehrlinien-, Stab-Linien-, funktionale, divisionale, Matr
 ### Merksatz
 
 Organisation heißt, Aufgaben, Verantwortung, Entscheidungen und Prozesse so zu gestalten, dass Menschen gemeinsam gute Ergebnisse erzielen.
+
+### 📒 Aus deiner Mitschrift
+
+**4.1 Warum Organisation?** Sie schafft **Struktur und Ordnung** und beantwortet: **Wer macht was, wann, wie und mit wem?** → die Tätigkeiten werden aufeinander abgestimmt. Z. B.: Wer entscheidet? Wer ist verantwortlich? Wer berichtet wem? Wer spricht mit Kunden? Wer bestellt Material? Wer erstellt Rechnungen? Wer stellt Mitarbeiter ein? Wer kontrolliert die Qualität?
+**❗ 4.4 Aufbau- und Ablauforganisation**
+
+| **Aufbauorganisation** = **Wer macht was?** Struktur des Unternehmens | Welche Stellen gibt es? · Welche Abteilungen? · Wer ist wem unterstellt? · Wer trägt Verantwortung? |
+|---|---|
+| **Ablauforganisation** = **Wie läuft es ab?** Prozesse | Welche Aufgabe zuerst, welche danach? · Wer braucht welche Informationen? · Wie lange dauert ein Prozess? · Wo entstehen Schnittstellen? |
 
 ## Prüfungsfragen mit Antworten
 
@@ -636,9 +834,28 @@ Dezentral: schnellere Entscheidungen, Kundennähe, Eigenverantwortung.
 **Antwort:** **Zentralisierung**
 Zentral: einheitliche Entscheidungen, bessere zentrale Kontrolle.
 
-**Frage 10:** Klausur-Fall: Eine Fitnessstudio-Kette mit 40 Studios überlegt, ob die Studioleiter selbst über Kurse und Aushilfen entscheiden sollen. Was empfiehlst du?
+**Frage 10:** Welche Frage beantwortet **Organisation**?
+
+**Antwort:** **Wer macht was, wann, wie und mit wem?**
+Organisation schafft Struktur und Ordnung und stimmt die Tätigkeiten aufeinander ab.
+
+**Frage 11:** Kurzformel der **Aufbauorganisation**?
+
+**Antwort:** **Wer macht was?**
+Struktur: Stellen, Abteilungen, Unterstellung, Verantwortung.
+
+**Frage 12:** Kurzformel der **Ablauforganisation**?
+
+**Antwort:** **Wie läuft es ab?**
+Prozesse: Reihenfolge, Informationen, Dauer, Schnittstellen.
+
+**Frage 13:** Klausur-Fall: Eine Fitnessstudio-Kette mit 40 Studios überlegt, ob die Studioleiter selbst über Kurse und Aushilfen entscheiden sollen. Was empfiehlst du?
 
 **Antwort:** Eher **Dezentralisierung**: schnellere Entscheidungen, Nähe zu lokalen Kunden, Eigenverantwortung der Leiter. Risiko: uneinheitliche Qualität → zentrale Leitplanken (Markenstandards, Budget) behalten. Wichtig ist eine begründete Abwägung von Vor- und Nachteilen.
+
+**Frage 14:** Klausur: Erkläre den Unterschied zwischen Aufbau- und Ablauforganisation.
+
+**Antwort:** **Aufbauorganisation** = Wer macht was? Struktur: Stellen, Abteilungen, Unterstellung, Verantwortung. **Ablauforganisation** = Wie läuft es ab? Prozesse: Reihenfolge der Aufgaben, Informationen, Dauer, Schnittstellen.
 
 
 ---
@@ -683,6 +900,10 @@ a) Definieren Sie den Begriff Unternehmensführung. b) Beschreiben Sie zwei wese
 b) **Autoritär**: Die Führungskraft entscheidet weitgehend selbst, Mitarbeiter erhalten klare Anweisungen. Vorteile: schnelle Entscheidungen, klare Verantwortung. Nachteile: geringe Beteiligung, Gefahr sinkender Motivation.
 **Kooperativ**: Mitarbeiter werden in Entscheidungen einbezogen, die Führungskraft gibt Orientierung. Vorteile: Beteiligung, Identifikation, Nutzung des Mitarbeiterwissens. Nachteile: Entscheidungen dauern länger, Konflikte müssen moderiert werden.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Strategisch oder operativ? Der Merksatz hilft immer: **„Die richtigen Dinge tun“** (strategisch: Märkte, Technologien, 5–10 Jahre) vs. **„Die Dinge richtig tun“** (operativ: diese Woche, heute, Lager, Schichtplan).
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### ❗ Unternehmensführung (5.1)
@@ -701,6 +922,18 @@ Alle Aktivitäten, mit denen ein Unternehmen bzw. seine Führungskräfte darauf 
 | **Laissez-faire** kaum Eingriffe, große Freiräume | ➕ bei hochqualifizierten, selbstständigen Teams ➖ fehlende Orientierung, unklare Verantwortung, mangelnde Koordination |
 
 Kein Stil ist grundsätzlich gut oder schlecht – **entscheidend ist die Situation**.
+
+### 📒 Aus deiner Mitschrift
+
+**5.1** Unternehmensführung beantwortet: Wer sorgt dafür, dass das Unternehmen seine Ziele tatsächlich erreicht? **Management** = Menschen und Ressourcen so steuern, dass gemeinsame Ziele erreicht werden – nicht nur Anweisungen geben, sondern Orientierung geben, Entscheidungen treffen, Ressourcen bereitstellen und Menschen zur gemeinsamen Leistung befähigen.
+**5.3 Strategisch vs. operativ**
+
+| **strategisch** – langfristige Entwicklung | Wo wollen wir in 5 oder 10 Jahren stehen? · Welche Märkte? · Welche Technologien? · Welche Wettbewerbsvorteile? · In welche Geschäftsfelder investieren? |
+|---|---|
+| **operativ** – kurzfristiges Tagesgeschäft | Wie viele Produkte diese Woche? · Welche Mitarbeiter einsetzen? · Wie hoch ist der Lagerbestand? · Welche Kundenaufträge heute? |
+
+**Merksatz**: Strategisch – **Tun wir die richtigen Dinge?** · Operativ – **Tun wir die Dinge richtig?**
+**5.10 Führung** = Menschen zielorientiert beeinflussen und unterstützen. Klassische Stile: autoritär, kooperativ, Laissez-faire.
 
 ## Prüfungsfragen mit Antworten
 
@@ -746,9 +979,32 @@ Risiken: fehlende Orientierung, unklare Verantwortlichkeiten, mangelnde Koordina
 **Antwort:** **Keiner – entscheidend ist die Situation**
 „Kein Führungsstil ist für jede Situation optimal.“
 
-**Frage 10:** Klausur: a) Definiere Unternehmensführung. b) Beschreibe zwei Führungsstile.
+**Frage 10:** Was bedeutet **Management** laut Mitschrift?
+
+**Antwort:** **Menschen und Ressourcen so zu steuern, dass gemeinsame Ziele erreicht werden**
+Gutes Management: Orientierung geben, entscheiden, Ressourcen bereitstellen, Menschen befähigen.
+
+**Frage 11:** Merksatz: Was fragt das **strategische** Management?
+
+**Antwort:** **Tun wir die richtigen Dinge?**
+Operatives Management: Tun wir die Dinge richtig?
+
+**Frage 12:** Merksatz: Was fragt das **operative** Management?
+
+**Antwort:** **Tun wir die Dinge richtig?**
+
+**Frage 13:** Was bedeutet **Führung**?
+
+**Antwort:** **Menschen zielorientiert zu beeinflussen und zu unterstützen**
+Klassische Stile: autoritär, kooperativ, Laissez-faire.
+
+**Frage 14:** Klausur: a) Definiere Unternehmensführung. b) Beschreibe zwei Führungsstile.
 
 **Antwort:** a) Alle Aktivitäten, mit denen Unternehmen/Führungskräfte auf die Unternehmensziele ausgerichtet werden (Planung, Entscheidung, Organisation, Führung, Kontrolle). b) **Autoritär**: Chef entscheidet allein, schnell, aber Motivation sinkt. **Kooperativ**: Mitarbeiter werden einbezogen, mehr Identifikation, aber langsamer.
+
+**Frage 15:** Klausur: Unterscheide strategisches und operatives Management (mit Merksatz).
+
+**Antwort:** **Strategisch**: langfristige Entwicklung, z. B. „Welche Märkte wollen wir bearbeiten?“ → Tun wir die richtigen Dinge? **Operativ**: kurzfristiges Tagesgeschäft, z. B. „Welche Kundenaufträge heute?“ → Tun wir die Dinge richtig?
 
 
 ---
@@ -796,6 +1052,10 @@ Gehalt ist bei Herzberg ein **Hygienefaktor**, kein Motivator. Und das Verhältn
 
 Bsp.: Eine Gehaltserhöhung reduziert Unzufriedenheit, garantiert aber keine langfristige Begeisterung.
 
+### 📒 Aus deiner Mitschrift
+
+**5.15 Motivation**: Eine zentrale Aufgabe von Führung ist es, Motivation zu ermöglichen und zu fördern. Motivation = vereinfacht die **Kräfte, die Menschen dazu bewegen, ein bestimmtes Verhalten zu zeigen**. Menschen arbeiten nicht ausschließlich für Geld. **Motivationsfaktoren**: Einkommen · Sicherheit · Anerkennung · interessante Aufgaben · Entwicklungsmöglichkeiten · Selbstständigkeit · Verantwortung · soziale Beziehungen · Sinn.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Was ist **intrinsische Motivation**?
@@ -831,6 +1091,19 @@ Gehalt ist ein Hygienefaktor.
 **Frage 7:** In welcher **Reihenfolge** wirken die Faktoren nach Herzberg (laut Skript)?
 
 **Antwort:** **Erst müssen die Hygienefaktoren erfüllt sein, dann wirken die Motivatoren**
+
+**Frage 8:** Was bezeichnet **Motivation** vereinfacht?
+
+**Antwort:** **Die Kräfte, die Menschen dazu bewegen, ein bestimmtes Verhalten zu zeigen**
+Menschen arbeiten nicht ausschließlich für Geld.
+
+**Frage 9:** Was ist eine **zentrale Aufgabe von Führung** in Bezug auf Motivation?
+
+**Antwort:** **Motivation zu ermöglichen und zu fördern**
+
+**Frage 10:** Welche Liste enthält nur **Motivationsfaktoren** aus der Mitschrift?
+
+**Antwort:** **Einkommen, Sicherheit, Anerkennung, interessante Aufgaben, Entwicklung, Selbstständigkeit, Verantwortung, soziale Beziehungen, Sinn**
 
 
 ---
@@ -972,6 +1245,11 @@ Gemeinsam: **normativer Rahmen** der Strategie.
 Langfristige Entwicklung. Strategie = **wo** konkurrieren und **wie** einen nachhaltigen Wettbewerbsvorteil erreichen. Instrumente: Umwelt- und Unternehmensanalyse, SWOT, Porter-Wettbewerbsstrategien, Ansoff-Matrix, BCG-Matrix. Entscheidungen: langfristig, hohe Investitionen, große Unsicherheit.
 Erfolg = **Strategie + Organisation + Ressourcen + Umsetzung + Kontrolle**.
 
+### 📒 Aus deiner Mitschrift
+
+**❗ 5.4 Vision & Mission**: Führung beginnt häufig mit der Frage, wohin sich ein Unternehmen entwickeln möchte. **Vision** = langfristiges Zukunftsbild – „Wie soll unser Unternehmen in Zukunft aussehen?“ · **Mission** = grundlegender Zweck bzw. Aufgabe – „Warum gibt es uns? Welchen Nutzen wollen wir schaffen?“
+Bsp. Unternehmen für nachhaltige Mobilität – Vision: „Wir wollen die führende Plattform für nachhaltige individuelle Mobilität in Europa werden.“ Mission: „Wir ermöglichen Menschen eine einfache, bezahlbare und umweltfreundliche Mobilität.“ Vision und Mission **geben Orientierung**.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Was beschreibt die **Vision**?
@@ -1024,7 +1302,22 @@ Weitere: Umwelt- und Unternehmensanalyse, Porter-Wettbewerbsstrategien.
 
 **Antwort:** **Die Vision zeigt das Zukunftsbild (wohin?), die Mission den heutigen Zweck und Nutzen (warum?)**
 
-**Frage 12:** Klausur: Was ist der Unterschied zwischen Vision und Mission? (mit Beispiel)
+**Frage 12:** Womit beginnt Führung laut Mitschrift häufig?
+
+**Antwort:** **Mit der Frage, wohin sich ein Unternehmen entwickeln möchte (Vision & Mission)**
+Vision und Mission geben Orientierung.
+
+**Frage 13:** Welche Frage beantwortet die **Vision** laut Mitschrift?
+
+**Antwort:** **„Wie soll unser Unternehmen in Zukunft aussehen?“**
+Vision = langfristiges Zukunftsbild.
+
+**Frage 14:** Welche Frage beantwortet die **Mission** laut Mitschrift?
+
+**Antwort:** **„Warum gibt es uns? Welchen Nutzen wollen wir schaffen?“**
+Mission = grundlegender Zweck bzw. Aufgabe des Unternehmens.
+
+**Frage 15:** Klausur: Was ist der Unterschied zwischen Vision und Mission? (mit Beispiel)
 
 **Antwort:** **Vision** = Zukunftsbild (wohin?), z. B. „Der beliebteste Sportverein der Region werden.“ **Mission** = heutiger Zweck (warum?), z. B. „Wir bringen Kinder in Bewegung und fördern Teamgeist.“
 

@@ -38,6 +38,10 @@ a) Definieren Sie den Begriff Unternehmensführung. b) Beschreiben Sie zwei wese
 b) **Autoritär**: Die Führungskraft entscheidet weitgehend selbst, Mitarbeiter erhalten klare Anweisungen. Vorteile: schnelle Entscheidungen, klare Verantwortung. Nachteile: geringe Beteiligung, Gefahr sinkender Motivation.
 **Kooperativ**: Mitarbeiter werden in Entscheidungen einbezogen, die Führungskraft gibt Orientierung. Vorteile: Beteiligung, Identifikation, Nutzung des Mitarbeiterwissens. Nachteile: Entscheidungen dauern länger, Konflikte müssen moderiert werden.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Strategisch oder operativ? Der Merksatz hilft immer: **„Die richtigen Dinge tun“** (strategisch: Märkte, Technologien, 5–10 Jahre) vs. **„Die Dinge richtig tun“** (operativ: diese Woche, heute, Lager, Schichtplan).
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### ❗ Unternehmensführung (5.1)
@@ -56,6 +60,18 @@ Alle Aktivitäten, mit denen ein Unternehmen bzw. seine Führungskräfte darauf 
 | **Laissez-faire** kaum Eingriffe, große Freiräume | ➕ bei hochqualifizierten, selbstständigen Teams ➖ fehlende Orientierung, unklare Verantwortung, mangelnde Koordination |
 
 Kein Stil ist grundsätzlich gut oder schlecht – **entscheidend ist die Situation**.
+
+### 📒 Aus deiner Mitschrift
+
+**5.1** Unternehmensführung beantwortet: Wer sorgt dafür, dass das Unternehmen seine Ziele tatsächlich erreicht? **Management** = Menschen und Ressourcen so steuern, dass gemeinsame Ziele erreicht werden – nicht nur Anweisungen geben, sondern Orientierung geben, Entscheidungen treffen, Ressourcen bereitstellen und Menschen zur gemeinsamen Leistung befähigen.
+**5.3 Strategisch vs. operativ**
+
+| **strategisch** – langfristige Entwicklung | Wo wollen wir in 5 oder 10 Jahren stehen? · Welche Märkte? · Welche Technologien? · Welche Wettbewerbsvorteile? · In welche Geschäftsfelder investieren? |
+|---|---|
+| **operativ** – kurzfristiges Tagesgeschäft | Wie viele Produkte diese Woche? · Welche Mitarbeiter einsetzen? · Wie hoch ist der Lagerbestand? · Welche Kundenaufträge heute? |
+
+**Merksatz**: Strategisch – **Tun wir die richtigen Dinge?** · Operativ – **Tun wir die Dinge richtig?**
+**5.10 Führung** = Menschen zielorientiert beeinflussen und unterstützen. Klassische Stile: autoritär, kooperativ, Laissez-faire.
 
 ## Prüfungsfragen mit Antworten
 
@@ -101,6 +117,29 @@ Risiken: fehlende Orientierung, unklare Verantwortlichkeiten, mangelnde Koordina
 **Antwort:** **Keiner – entscheidend ist die Situation**
 „Kein Führungsstil ist für jede Situation optimal.“
 
-**Frage 10:** Klausur: a) Definiere Unternehmensführung. b) Beschreibe zwei Führungsstile.
+**Frage 10:** Was bedeutet **Management** laut Mitschrift?
+
+**Antwort:** **Menschen und Ressourcen so zu steuern, dass gemeinsame Ziele erreicht werden**
+Gutes Management: Orientierung geben, entscheiden, Ressourcen bereitstellen, Menschen befähigen.
+
+**Frage 11:** Merksatz: Was fragt das **strategische** Management?
+
+**Antwort:** **Tun wir die richtigen Dinge?**
+Operatives Management: Tun wir die Dinge richtig?
+
+**Frage 12:** Merksatz: Was fragt das **operative** Management?
+
+**Antwort:** **Tun wir die Dinge richtig?**
+
+**Frage 13:** Was bedeutet **Führung**?
+
+**Antwort:** **Menschen zielorientiert zu beeinflussen und zu unterstützen**
+Klassische Stile: autoritär, kooperativ, Laissez-faire.
+
+**Frage 14:** Klausur: a) Definiere Unternehmensführung. b) Beschreibe zwei Führungsstile.
 
 **Antwort:** a) Alle Aktivitäten, mit denen Unternehmen/Führungskräfte auf die Unternehmensziele ausgerichtet werden (Planung, Entscheidung, Organisation, Führung, Kontrolle). b) **Autoritär**: Chef entscheidet allein, schnell, aber Motivation sinkt. **Kooperativ**: Mitarbeiter werden einbezogen, mehr Identifikation, aber langsamer.
+
+**Frage 15:** Klausur: Unterscheide strategisches und operatives Management (mit Merksatz).
+
+**Antwort:** **Strategisch**: langfristige Entwicklung, z. B. „Welche Märkte wollen wir bearbeiten?“ → Tun wir die richtigen Dinge? **Operativ**: kurzfristiges Tagesgeschäft, z. B. „Welche Kundenaufträge heute?“ → Tun wir die Dinge richtig?

@@ -34,6 +34,10 @@ Erläutern Sie Zentralisierung und Dezentralisierung und nennen Sie jeweils Vor-
 **Musterlösung:** **Zentralisierung**: Entscheidungen fallen überwiegend auf höheren Hierarchieebenen (Bsp.: Die Zentrale entscheidet über fast alle Investitionen). Vorteile: einheitliche Entscheidungen, bessere Kontrolle, Expertenwissen. Nachteile: langsamer, weniger Eigenverantwortung, Entfernung vom Kunden.
 **Dezentralisierung**: Entscheidungen werden auf niedrigere Ebenen verlagert (Bsp.: Der Filialleiter entscheidet selbst über bestimmte Investitionen). Vorteile: schneller, mehr Eigenverantwortung, Kundennähe. Nachteile: uneinheitliche Entscheidungen, Kontrollaufwand, Doppelarbeit.
 
+### 📒 Ergänzung aus deiner Mitschrift
+
+Die zwei Kurzformeln reichen, um jede Frage zuzuordnen: **Aufbau = „Wer macht was?“** (Stellen, Abteilungen, Unterstellung, Verantwortung) und **Ablauf = „Wie läuft es ab?“** (Reihenfolge, Informationen, Dauer, Schnittstellen).
+
 ## Spickzettel: das Wichtigste kompakt
 
 ### Aufbau vs. Ablauf
@@ -55,6 +59,15 @@ Klassisch: Einlinien-, Mehrlinien-, Stab-Linien-, funktionale, divisionale, Matr
 ### Merksatz
 
 Organisation heißt, Aufgaben, Verantwortung, Entscheidungen und Prozesse so zu gestalten, dass Menschen gemeinsam gute Ergebnisse erzielen.
+
+### 📒 Aus deiner Mitschrift
+
+**4.1 Warum Organisation?** Sie schafft **Struktur und Ordnung** und beantwortet: **Wer macht was, wann, wie und mit wem?** → die Tätigkeiten werden aufeinander abgestimmt. Z. B.: Wer entscheidet? Wer ist verantwortlich? Wer berichtet wem? Wer spricht mit Kunden? Wer bestellt Material? Wer erstellt Rechnungen? Wer stellt Mitarbeiter ein? Wer kontrolliert die Qualität?
+**❗ 4.4 Aufbau- und Ablauforganisation**
+
+| **Aufbauorganisation** = **Wer macht was?** Struktur des Unternehmens | Welche Stellen gibt es? · Welche Abteilungen? · Wer ist wem unterstellt? · Wer trägt Verantwortung? |
+|---|---|
+| **Ablauforganisation** = **Wie läuft es ab?** Prozesse | Welche Aufgabe zuerst, welche danach? · Wer braucht welche Informationen? · Wie lange dauert ein Prozess? · Wo entstehen Schnittstellen? |
 
 ## Prüfungsfragen mit Antworten
 
@@ -100,6 +113,25 @@ Dezentral: schnellere Entscheidungen, Kundennähe, Eigenverantwortung.
 **Antwort:** **Zentralisierung**
 Zentral: einheitliche Entscheidungen, bessere zentrale Kontrolle.
 
-**Frage 10:** Klausur-Fall: Eine Fitnessstudio-Kette mit 40 Studios überlegt, ob die Studioleiter selbst über Kurse und Aushilfen entscheiden sollen. Was empfiehlst du?
+**Frage 10:** Welche Frage beantwortet **Organisation**?
+
+**Antwort:** **Wer macht was, wann, wie und mit wem?**
+Organisation schafft Struktur und Ordnung und stimmt die Tätigkeiten aufeinander ab.
+
+**Frage 11:** Kurzformel der **Aufbauorganisation**?
+
+**Antwort:** **Wer macht was?**
+Struktur: Stellen, Abteilungen, Unterstellung, Verantwortung.
+
+**Frage 12:** Kurzformel der **Ablauforganisation**?
+
+**Antwort:** **Wie läuft es ab?**
+Prozesse: Reihenfolge, Informationen, Dauer, Schnittstellen.
+
+**Frage 13:** Klausur-Fall: Eine Fitnessstudio-Kette mit 40 Studios überlegt, ob die Studioleiter selbst über Kurse und Aushilfen entscheiden sollen. Was empfiehlst du?
 
 **Antwort:** Eher **Dezentralisierung**: schnellere Entscheidungen, Nähe zu lokalen Kunden, Eigenverantwortung der Leiter. Risiko: uneinheitliche Qualität → zentrale Leitplanken (Markenstandards, Budget) behalten. Wichtig ist eine begründete Abwägung von Vor- und Nachteilen.
+
+**Frage 14:** Klausur: Erkläre den Unterschied zwischen Aufbau- und Ablauforganisation.
+
+**Antwort:** **Aufbauorganisation** = Wer macht was? Struktur: Stellen, Abteilungen, Unterstellung, Verantwortung. **Ablauforganisation** = Wie läuft es ab? Prozesse: Reihenfolge der Aufgaben, Informationen, Dauer, Schnittstellen.

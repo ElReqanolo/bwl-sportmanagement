@@ -46,6 +46,11 @@ Gemeinsam: **normativer Rahmen** der Strategie.
 Langfristige Entwicklung. Strategie = **wo** konkurrieren und **wie** einen nachhaltigen Wettbewerbsvorteil erreichen. Instrumente: Umwelt- und Unternehmensanalyse, SWOT, Porter-Wettbewerbsstrategien, Ansoff-Matrix, BCG-Matrix. Entscheidungen: langfristig, hohe Investitionen, große Unsicherheit.
 Erfolg = **Strategie + Organisation + Ressourcen + Umsetzung + Kontrolle**.
 
+### 📒 Aus deiner Mitschrift
+
+**❗ 5.4 Vision & Mission**: Führung beginnt häufig mit der Frage, wohin sich ein Unternehmen entwickeln möchte. **Vision** = langfristiges Zukunftsbild – „Wie soll unser Unternehmen in Zukunft aussehen?“ · **Mission** = grundlegender Zweck bzw. Aufgabe – „Warum gibt es uns? Welchen Nutzen wollen wir schaffen?“
+Bsp. Unternehmen für nachhaltige Mobilität – Vision: „Wir wollen die führende Plattform für nachhaltige individuelle Mobilität in Europa werden.“ Mission: „Wir ermöglichen Menschen eine einfache, bezahlbare und umweltfreundliche Mobilität.“ Vision und Mission **geben Orientierung**.
+
 ## Prüfungsfragen mit Antworten
 
 **Frage 1:** Was beschreibt die **Vision**?
@@ -98,6 +103,21 @@ Weitere: Umwelt- und Unternehmensanalyse, Porter-Wettbewerbsstrategien.
 
 **Antwort:** **Die Vision zeigt das Zukunftsbild (wohin?), die Mission den heutigen Zweck und Nutzen (warum?)**
 
-**Frage 12:** Klausur: Was ist der Unterschied zwischen Vision und Mission? (mit Beispiel)
+**Frage 12:** Womit beginnt Führung laut Mitschrift häufig?
+
+**Antwort:** **Mit der Frage, wohin sich ein Unternehmen entwickeln möchte (Vision & Mission)**
+Vision und Mission geben Orientierung.
+
+**Frage 13:** Welche Frage beantwortet die **Vision** laut Mitschrift?
+
+**Antwort:** **„Wie soll unser Unternehmen in Zukunft aussehen?“**
+Vision = langfristiges Zukunftsbild.
+
+**Frage 14:** Welche Frage beantwortet die **Mission** laut Mitschrift?
+
+**Antwort:** **„Warum gibt es uns? Welchen Nutzen wollen wir schaffen?“**
+Mission = grundlegender Zweck bzw. Aufgabe des Unternehmens.
+
+**Frage 15:** Klausur: Was ist der Unterschied zwischen Vision und Mission? (mit Beispiel)
 
 **Antwort:** **Vision** = Zukunftsbild (wohin?), z. B. „Der beliebteste Sportverein der Region werden.“ **Mission** = heutiger Zweck (warum?), z. B. „Wir bringen Kinder in Bewegung und fördern Teamgeist.“
