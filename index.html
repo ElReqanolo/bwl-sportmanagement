@@ -776,6 +776,10 @@ const VIDEO={
   // Überblicksvideo je Fach: bwl:'Titel' → Datei video/bwl.mp4 (erscheint auf der Fachseite)
   // Themenvideos: b_grund:'Titel' → Datei video/b_grund.mp4 (erscheint oben in der Erklärung und als Knopf am Thema)
   bwl:'BWL-Klausur-Guide',marketing:'Klausur-Crashkurs Marketing',
+  b_grund:'BWL: Klausur-Playbook',b_ziele:'BWL: Unternehmensziele',b_stake:'BWL: Stakeholder',b_umwelt:'BWL: Umweltanalyse',b_gruend:'BWL: Gründung & Businessplan',
+  b_org:'BWL: Organisation',b_fuehr:'BWL: Unternehmensführung',b_motiv:'BWL: Motivation & Herzberg',b_kultur:'BWL: Kultur & Kompetenzen',b_strat:'BWL: Vision & Strategie',
+  m_mix:'Marketing-Mix & 7 P',m_sinne:'Multisensorisches Marketing',m_werbung:'Das Werbekonzept',m_plz:'Produktlebenszyklus',m_people:'People & Process im Handel',
+  m_promo:'Promotion',m_markt:'Absatzmarkt',m_betrieb:'Betriebe & Transaktionen',
 };
 function home(){if(!SUBJ[S.f])return subjects();cur=null;const F=fach(),T=F.topics(),k=kkStat(T),two=n=>String(n).padStart(2,'0');$('brand').textContent=F.emo+' '+(F.short||F.name)+'-Quest';
   show(`<div class="page"><section class="hero sm"><p class="eyebrow">${F.sem||1}. Semester · ${T.length} Themen</p><h2 class="display">${F.name}</h2><p class="lead">Lies zuerst die <b>Erklärung</b>, dann sammle XP beim <b>Üben</b>. Für ⭐ brauchst du 5 / 15 / 30 richtige Antworten.</p></section>
