@@ -25,6 +25,13 @@ const {chromium}=require('playwright');
       if(g.fields&&!document.querySelector('.fields input:not([readonly])')&&correct(g)!==true)bad.push('Joker trägt falschen Wert ein: '+t.id)}}
     // Überspringen: neue Aufgabe, Boss-Platz, Leben und Serie bleiben
     S.f='bwl';S.skip=2;S.streak=4;start(null);{const n=cur.n,l=cur.lives,g=cur.g;$('skp').click();if(cur.n!==n||cur.lives!==l||S.streak!==4||S.skip!==1||cur.g===g)bad.push('Überspringen kaputt')}
+    // Längste Serie: Klick auf die Serie oben zeigt sie, zweiter Klick schließt
+    {const b=S.best;S.streak=0;S.best=7;$('streak').click();const p=$('spop');if(!p||!/7/.test(p.textContent)||$('streak').getAttribute('aria-expanded')!=='true')bad.push('Längste Serie wird nicht angezeigt');
+     $('streak').click();if($('spop'))bad.push('Fenster Längste Serie schließt nicht');S.best=b}
+    // XP pro Fach: Gutschrift landet im aktuellen Fach, Klick auf XP zeigt die Liste
+    {const x=S.xp,f=S.f,xf=JSON.stringify(xpByFach()),k=Object.keys(SUBJ)[1];S.f=k;const v=S.xf[k]||0;addXP(5);if(S.xf[k]!==v+5||S.xp!==x+5)bad.push('XP pro Fach zählt falsch');
+     $('xp').click();const p=$('spop');if(!p||!p.querySelector('.xpf')||!p.textContent.includes(SUBJ[k].short||SUBJ[k].name))bad.push('XP pro Fach wird nicht angezeigt');
+     $('streak').click();if(!$('spop')||$('spop').querySelector('.xpf'))bad.push('Wechsel XP → Serie kaputt');$('streak').click();S.xp=x;S.f=f;S.xf=JSON.parse(xf)}
     // Karteikarten: jedes Thema hat Karten, IDs eindeutig, Leitner-Fächer wandern richtig
     for(const t of ALL){const C=kkCards(t);if(!C.length)bad.push('keine Karteikarten: '+t.id);if(new Set(C.map(c=>c.id)).size!==C.length)bad.push('Karten-ID doppelt: '+t.id);
       for(const c of C){d.innerHTML=c.f+'<hr>'+c.b;tex(d);const e=d.querySelector('.katex-error');if(e)bad.push('Karteikarte '+t.id+': '+e.title)}}
@@ -77,6 +84,21 @@ const {chromium}=require('playwright');
      focusUi(false);foStart(25);Object.defineProperty(document,'hidden',{configurable:true,get:()=>true});foTick();FO.hid-=31e3;delete document.hidden;foTick();
      if(FO||S.xp!==x0+50||!/verloren/.test($('focus').textContent))bad.push('Tab verlassen bricht Fokus nicht ab');
      $('focus').remove();foPaint();S.xp=x0;S.fok=f0}
+    // Prüfungsmodus: Themen gleichmäßig verteilt, ein Versuch, Auswertung pro Thema mit Link zum Üben; Boss-Kampf zeigt sie auch
+    {const f0=S.f,x0=S.xp,px=JSON.stringify(S.px||{});S.f=Object.keys(SUBJ)[0];const T=fach().topics(),A=T[0].id,B=T[1].id;
+     const ans=ok=>{const g=cur.g;if(g.choices)cur.sel=ok?g.correct:(g.correct+1)%g.choices.length;else if(g.fields)document.querySelectorAll('.fields input').forEach((el,i)=>{const f=g.fields[i];el.value=String(ok&&'a' in f?f.a:987654.321).replace('.',',')});else cur.click=ok?g.click:[g.click[0]+1,g.click[1]];check()};
+     pruefung();if(document.querySelectorAll('.pts input').length!==T.length||!document.querySelectorAll('.pts input:checked').length)bad.push('Prüfung: Themenauswahl fehlt');
+     $('pnone').click();if(!$('pgo').disabled)bad.push('Prüfung: ohne Thema startbar');
+     pStart([A,B],10);const c={};cur.plan.forEach(id=>c[id]=(c[id]||0)+1);if(c[A]!==5||c[B]!==5)bad.push('Prüfung: Verteilung ungleich '+JSON.stringify(c));
+     if($('tip')||$('skp')||$('solb'))bad.push('Prüfung: Joker oder Lösung sichtbar');
+     for(let i=0;i<10;i++){const a=cur.t.id===A;ans(a);if(!cur.done)bad.push('Prüfung: zweiter Versuch möglich');check()}
+     if(!document.querySelector('.ausw'))bad.push('Prüfung: keine Auswertung');else{const g=document.querySelector('.arow.good'),w=document.querySelector('.arow.weak');
+       if(!g||!g.textContent.includes(T[0].name)||!/5\/5/.test(g.textContent))bad.push('Prüfung: perfektes Thema fehlt');
+       if(!w||!w.textContent.includes(T[1].name)||!w.querySelector(`button[onclick="start('${B}')"]`))bad.push('Prüfung: schwaches Thema ohne Üben-Link')}
+     if(S.px[S.f].p!==50)bad.push('Prüfung: Ergebnis nicht gespeichert');
+     start(null);cur.log=[{id:A,ok:true},{id:B,ok:false}];cur.n=10;next();if(!document.querySelector('.ausw .arow.weak'))bad.push('Boss: keine Themen-Auswertung');
+     start(null);for(let i=0;i<3&&!(cur.n>=10||cur.lives<=0);i++){const id=cur.t.id;ans(i!==1);if(cur.log[i].id!==id||cur.log[i].ok!==(i!==1))bad.push('Boss: Thema nicht mitgespeichert');check()}
+     S.f=f0;S.xp=x0;S.px=JSON.parse(px)}
     if(!document.querySelector('.intro'))bad.push('Startbildschirm fehlt');
     return [[...new Set(bad)].slice(0,30),Object.values(SUBJ).flatMap(f=>f.topics()).map(t=>t.id)]});
   const fs=require('fs');for(const k in await p.evaluate(()=>VIDEO))if(!fs.existsSync(__dirname+'/video/'+k+'.mp4'))errs.push('Video fehlt: video/'+k+'.mp4');
