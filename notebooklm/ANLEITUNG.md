@@ -3,7 +3,7 @@
 Hier liegt alles, um für jedes Thema der Lernseite ein **Lernvideo** (Video Overview) und einen **Podcast** (Audio Overview) zu erstellen und auf der Seite einzubauen – genau wie auf der Mathe-Seite.
 
 - `NotebookLM_Quellen/` – gleicher Aufbau wie bei der Mathe-Seite: pro Fach ein Ordner mit nummerierten Themen-Dateien (`BWL/01_…md`, `Marketing/04_Produktlebenszyklus.md`, …) und eine Datei mit allen Themen (`BWL_alle_Themen.md`, `Marketing_alle_Themen.md`). Jede Datei enthält Klausurrahmen, Erklärung, Klausuraufgabe mit Musterlösung, Spickzettel, Formeln/Rechenbeispiele und alle Prüfungsfragen mit Antworten – nur aus deinen neuen Unterlagen.
-- `export.js` – erzeugt die Quellen neu, wenn sich Inhalte in `bwl.js` oder `marketing.js` ändern: `node notebooklm/export.js` (schreibt nach `notebooklm/NotebookLM_Quellen/`)
+- `tools/export-notebooklm.js` – erzeugt die Quellen neu, wenn sich Inhalte in `bwl.js` oder `marketing.js` ändern: `node tools/export-notebooklm.js` (schreibt nach `notebooklm/NotebookLM_Quellen/`; gleiche Inhalte ergeben gleiche Dateien)
 
 ## 1. Notebook anlegen
 
@@ -75,20 +75,20 @@ Ohne ffmpeg: Dateien einfach unverändert hochladen (solange unter 100 MB), oder
 ## 5. Auf der Seite einbauen
 
 1. Dateien mit dem Namen aus der Tabelle unten ablegen: Podcast nach `podcast/nlm/`, Video nach `video/` (auf GitHub: Ordner öffnen → **Add file → Upload files**).
-2. **Podcast eintragen** in `podcast.js` im Block `NLM`:
+2. **Podcast eintragen** in `medien.js` im Block `NLM`:
    ```js
-   const NLM={
+   Object.assign(NLM,{
      b_grund:[['b_grund','Ökonomisches Prinzip einfach erklärt']],
      bwl:[['bwl','BWL: Alles für die Klausur']],      // Fach-Folge, erscheint auf der Fachseite
-   };
+   });
    ```
-3. **Video eintragen** in `index.html` im Block `const VIDEO={…}`:
+3. **Video eintragen** in `medien.js` im Block `VIDEO`:
    ```js
    bwl:'BWL-Klausur-Crashkurs',          // Überblicksvideo auf der Fachseite
    b_grund:'Ökonomisches Prinzip',       // Themenvideo oben in der Erklärung
    ```
-4. In `index.html` bei `<script src="podcast.js?v=1">` die Zahl um eins erhöhen (sonst zeigt der Browser die alte Version).
-5. Der Selbsttest (`npm test`, läuft auch automatisch auf GitHub) meldet, falls eine eingetragene Datei fehlt.
+4. `node tools/versionen.js` ausführen. Das aktualisiert die `?v=`-Nummern in `index.html`, damit der Browser die neue Version lädt.
+5. Der Selbsttest (`npm test`, läuft auch automatisch auf GitHub) meldet, falls eine eingetragene Datei fehlt, eine Datei nirgends eingetragen ist oder Schritt 4 vergessen wurde.
 
 Jedes Video und jeder Podcast gibt beim ersten vollständigen Anschauen/Anhören XP (2 XP pro Minute, Vorspulen zählt nicht).
 

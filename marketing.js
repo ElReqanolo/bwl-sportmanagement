@@ -1,5 +1,5 @@
 // ===== Marketing: Zusammenfassung (7P, Multisensorik, Werbekonzept, PLZ, People, Promotion, Absatzmarkt, Betriebe) =====
-// nutzt ri, pick, shuffle, mc, mcq, QB, G, SUBJ aus index.html sowie cls und KA aus bwl.js
+// nutzt ri, pick, shuffle, mc, mcq, QB, G, SUBJ, cls, KA aus engine.js
 
 const M_7P=[['Product','Produktpolitik'],['Price','Konditionen- und Preispolitik'],['Place','Distributionspolitik'],['Promotion','Kommunikationspolitik'],['People','Personal'],['Physical Environment','Verkaufsraum'],['Process','Dienstleistungsprozesse']];
 const M_PLZ=[['Entwicklung','Noch keine Verkaufserlöse, aber erhebliche Kosten'],['Einführung','Absatz wächst langsam, noch keine Gewinne wegen hoher Einführungskosten'],['Wachstum','Schnelle Akzeptanz, Absatz steigt deutlich, Gewinne werden erzielt (Break-even)'],['Reife','Wachstum verlangsamt sich, fast alle potenziellen Kunden haben gekauft, Gewinne unter Druck, Marketingausgaben steigen wieder'],['Degeneration','Absatz geht zurück, Gewinne fallen, Produkt läuft aus oder wird ersetzt (oder Relaunch)']];
