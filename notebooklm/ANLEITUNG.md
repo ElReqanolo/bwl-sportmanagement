@@ -74,7 +74,7 @@ Ohne ffmpeg: Dateien einfach unverändert hochladen (solange unter 100 MB), oder
 
 ## 5. Auf der Seite einbauen
 
-1. Dateien mit dem Namen aus der Tabelle unten ablegen: Podcast nach `podcast/nlm/`, Video nach `video/` (auf GitHub: Ordner öffnen → **Add file → Upload files**).
+1. Dateien mit dem Namen aus der Tabelle unten ablegen: Podcast nach `podcast/nlm/`, Video nach `video/`, beides im Medien-Repo des Semesters (1. Semester: `semester-1-dlm`, später `semester-<N>-dlm`; auf GitHub: Ordner öffnen → **Add file → Upload files**).
 2. **Podcast eintragen** in `medien.js` im Block `NLM`:
    ```js
    Object.assign(NLM,{

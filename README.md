@@ -10,4 +10,4 @@ Spielerische Lernseite für den Studiengang Sportmanagement mit zwei Fächern: *
 
 ## Medien
 
-Anleitung, fertige Prompts und eine Quelldatei pro Thema liegen in [`notebooklm/`](notebooklm/ANLEITUNG.md). Fertige Dateien kommen nach `podcast/nlm/<id>.m4a` bzw. `video/<id>.mp4` und werden in `NLM` bzw. `VIDEO` in `medien.js` eingetragen. Dann erscheinen sie wie auf der FM-Seite am Thema und auf der Fachseite, und das erste vollständige Anschauen/Anhören gibt XP.
+Anleitung, fertige Prompts und eine Quelldatei pro Thema liegen in [`notebooklm/`](notebooklm/ANLEITUNG.md). Fertige Dateien kommen ins Medien-Repo des Semesters (1. Semester: [semester-1-dlm](https://github.com/ElReqanolo/semester-1-dlm)) nach `podcast/nlm/<id>.m4a` bzw. `video/<id>.mp4` und werden in `NLM` bzw. `VIDEO` in `medien.js` eingetragen. Dann erscheinen sie wie auf der FM-Seite am Thema und auf der Fachseite, und das erste vollständige Anschauen/Anhören gibt XP.
