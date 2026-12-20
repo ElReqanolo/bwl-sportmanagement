@@ -1,5 +1,6 @@
-// ===== Einstellungen dieser Seite (alles andere steckt in engine.js, die in beiden Lern-Repos gleich ist) =====
+// ===== Einstellungen dieser Seite. Alles andere ist in beiden Lern-Repos gleich (Original in mathe-lernen). =====
 const SITE={
+  title:'Lern-Quest · BWL & Marketing',                 // Titel im Browser-Tab
   name:'Sportmanagement',                               // steht über der Fachauswahl
   key:'bwlsm',                                          // Name des Speicherstands im Browser – nie ändern, sonst ist der Fortschritt weg
   start:'bwl',                                          // Fach, wenn noch keins gewählt ist
