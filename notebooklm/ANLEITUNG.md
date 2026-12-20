@@ -3,7 +3,8 @@
 Hier liegt alles, um für jedes Thema der Lernseite ein **Lernvideo** (Video Overview) und einen **Podcast** (Audio Overview) zu erstellen und auf der Seite einzubauen – genau wie auf der FM-Seite.
 
 - `NotebookLM_Quellen/` – gleicher Aufbau wie bei der FM-Seite: pro Fach ein Ordner mit nummerierten Themen-Dateien (`BWL/01_…md`, `Marketing/04_Produktlebenszyklus.md`, …) und eine Datei mit allen Themen (`BWL_alle_Themen.md`, `Marketing_alle_Themen.md`). Jede Datei enthält Klausurrahmen, Erklärung, Klausuraufgabe mit Musterlösung, Spickzettel, Formeln/Rechenbeispiele und alle Prüfungsfragen mit Antworten – nur aus deinen neuen Unterlagen.
-- `tools/export-notebooklm.js` – erzeugt die Quellen neu, wenn sich Inhalte in `bwl.js` oder `marketing.js` ändern: `node tools/export-notebooklm.js` (schreibt nach `notebooklm/NotebookLM_Quellen/`; gleiche Inhalte ergeben gleiche Dateien)
+- `NotebookLM_Quellen/PROMPTS.md` – fertige Prompts für Podcast und Video zu jedem Fach und Thema, mit dem Dateinamen, unter dem die Seite die Folge erwartet.
+- `tools/export-notebooklm.js` – erzeugt die Quellen und die Prompts neu, wenn sich Inhalte in `bwl.js` oder `marketing.js` ändern: `node tools/export-notebooklm.js` (schreibt nach `notebooklm/NotebookLM_Quellen/`; gleiche Inhalte ergeben gleiche Dateien)
 
 ## 1. Notebook anlegen
 
