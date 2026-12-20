@@ -3,7 +3,7 @@
 // ❗ = laut Skript „!lernen“ bzw. mit Klausurhinweis
 
 // Zuordnungsaufgabe: {Kategorie:[Beispiele]} → Beispiel ziehen, Kategorie wählen (auch in marketing.js genutzt)
-function cls(map,q,sol){const ks=Object.keys(map),k=pick(ks),it=pick(map[k]);return mc(q(it),k,ks.filter(x=>x!==k),sol?sol(k,it):`Richtig: <b>${k}</b>`)}
+function cls(map,q,sol){const ks=Object.keys(map),k=pick(ks),it=pick(map[k]);return withAlt(mc(q(it),k,ks.filter(x=>x!==k),sol?sol(k,it):`Richtig: <b>${k}</b>`),{match:()=>zuo(map,q('…')+'<br><span class="mut">Ordne jede Zeile richtig zu.</span>')})}
 // Klausuraufgabe mit Musterlösung zum Aufklappen (in den Erklärungen)
 const KA=(aufgabe,loesung)=>`<div class="card" style="margin:1rem 0;border-left:4px solid var(--gold)"><b>📝 So kommt es in der Klausur:</b> ${aufgabe}<details style="margin-top:.5rem"><summary><b>Musterlösung anzeigen</b></summary>${loesung}</details></div>`;
 
@@ -443,3 +443,37 @@ b_motiv:{gens:[],theory:MS(`<b>5.15 Motivation</b>: Eine zentrale Aufgabe von F�
 b_strat:{gens:[],theory:MS(`<b>❗ 5.4 Vision & Mission</b>: Führung beginnt häufig mit der Frage, wohin sich ein Unternehmen entwickeln möchte. <b>Vision</b> = langfristiges Zukunftsbild – „Wie soll unser Unternehmen in Zukunft aussehen?“ · <b>Mission</b> = grundlegender Zweck bzw. Aufgabe – „Warum gibt es uns? Welchen Nutzen wollen wir schaffen?“
 <br>Bsp. Unternehmen für nachhaltige Mobilität – Vision: „Wir wollen die führende Plattform für nachhaltige individuelle Mobilität in Europa werden.“ Mission: „Wir ermöglichen Menschen eine einfache, bezahlbare und umweltfreundliche Mobilität.“ Vision und Mission <b>geben Orientierung</b>.`)},
 }).forEach(([id,a])=>{const t=BWL_TOPICS.find(x=>x.id===id);t.theory+=a.theory;t.gens.push(...a.gens);if(a.lern)t.lern+=a.lern;if(a.karten)t.karten=(t.karten||[]).concat(a.karten)});
+
+// ---------- Begriffe zum Eintippen (auch als Zuordnen/Ankreuzen): [Beschreibung, Begriff, weitere richtige Schreibweisen …] ----------
+const BWL_BEGR={
+ b_grund:[['Ziel ist fest vorgegeben, es soll mit möglichst geringem Mitteleinsatz erreicht werden','Minimalprinzip'],['Mittel sind fest vorgegeben, der Erfolg soll möglichst groß sein','Maximalprinzip'],
+  ['Wissenschaft, die einzelne Unternehmen und ihre Entscheidungen betrachtet','BWL','Betriebswirtschaftslehre'],['Wissenschaft, die die gesamte Volkswirtschaft betrachtet (Inflation, Konjunktur …)','VWL','Volkswirtschaftslehre'],
+  ['Knappe Mittel so einsetzen, dass Bedürfnisse möglichst gut befriedigt werden','Wirtschaften'],['Ausgangspunkt der BWL: Ressourcen sind begrenzt','Knappheit']],
+ b_ziele:[['Zielbeziehung, bei der sich die Ziele gegenseitig unterstützen','Zielharmonie'],['Zielbeziehung, bei der mehr vom einen weniger vom anderen bedeutet','Zielkonflikt'],
+  ['Zielbeziehung, bei der sich die Ziele kaum beeinflussen','Zielneutralität'],['Ziele, die in Zahlen messbar sind','quantitativ','quantitative Ziele'],['Ziele, die schwer messbar sind, z. B. Image','qualitativ','qualitative Ziele'],
+  ['Eigener Umsatz geteilt durch Marktvolumen × 100','Marktanteil'],['Maximal mögliche Nachfrage unter bestimmten Bedingungen','Marktpotenzial'],['Tatsächliche Nachfrage in einem Zeitraum','Marktvolumen'],
+  ['Erfolg ökonomisch, ökologisch und sozial messen (Profit, Planet, People)','Triple Bottom Line']],
+ b_stake:[['Personen oder Gruppen, die von einem Unternehmen betroffen sind oder Einfluss darauf haben','Stakeholder'],['Eigentümer bzw. Anteilseigner','Shareholder'],
+  ['Teil des Gewinns, den eine AG an ihre Aktionäre ausschüttet','Dividende'],['Rechtsform, bei der die Mitglieder Shareholder und Stakeholder zugleich sind','Genossenschaft','eG']],
+ b_umwelt:[['Porters Modell der Wettbewerbsstruktur einer Branche','Five Forces','Five-Forces'],['Analyse des weiteren Umfelds (Political, Economic, Social, Technological, Ecological, Legal)','PESTEL','PESTEL-Analyse'],
+  ['Analyse aus Stärken, Schwächen, Chancen und Risiken','SWOT','SWOT-Analyse'],['SWOT: interne positive Faktoren','Strengths','Stärken'],['SWOT: externe negative Faktoren','Threats','Risiken'],
+  ['SWOT: externe positive Faktoren','Opportunities','Chancen'],['Unternehmen im ständigen Austausch mit der Umwelt sind …','offene Systeme','offenes System']],
+ b_gruend:[['Dokument mit Geschäftsidee, Team, Markt, Finanzierung … für Gründer und Kapitalgeber','Businessplan'],['Beschreibt, wie Kundennutzen erzeugt und Geld verdient wird','Geschäftsmodell'],
+  ['Rechtlicher Rahmen, der Haftung, Eigentum und Entscheidungswege bestimmt','Rechtsform'],['Haftung nur mit Einlage bzw. Gesellschaftsvermögen, nicht mit Privatvermögen','Haftungsbeschränkung'],
+  ['Erster Punkt im Businessplan','Geschäftsidee']],
+ b_org:[['Struktur: Wer macht was? (Stellen, Abteilungen, Hierarchien)','Aufbauorganisation'],['Prozesse: Wie läuft es ab?','Ablauforganisation'],
+  ['Entscheidungen werden oben getroffen','Zentralisierung','Zentralisation'],['Entscheidungen werden weiter unten getroffen, z. B. vom Filialleiter','Dezentralisierung','Dezentralisation'],
+  ['Organisationsform mit Mehrfachunterstellung','Matrixorganisation','Matrix'],['Organisationsform: jeder hat genau einen Vorgesetzten','Einlinienorganisation','Einliniensystem']],
+ b_fuehr:[['Führungsstil: Führungskraft entscheidet selbst, klare Anweisungen','autoritär','autoritärer Führungsstil'],['Führungsstil: Mitarbeiter werden einbezogen','kooperativ','kooperativer Führungsstil'],
+  ['Führungsstil: kaum Eingriffe, große Freiräume','Laissez-faire'],['Management langfristiger Fragen: Tun wir die richtigen Dinge?','strategisches Management','strategisch'],
+  ['Management des Tagesgeschäfts: Tun wir die Dinge richtig?','operatives Management','operativ'],['Menschen zielorientiert beeinflussen und unterstützen','Führung']],
+ b_motiv:[['Motivation aus der Tätigkeit selbst','intrinsisch','intrinsische Motivation'],['Motivation durch äußere Anreize wie Gehalt oder Bonus','extrinsisch','extrinsische Motivation'],
+  ['Herzberg: Faktoren, deren Fehlen Unzufriedenheit auslöst (z. B. Gehalt)','Hygienefaktoren','Hygienefaktor'],['Herzberg: Faktoren für echte Zufriedenheit (Anerkennung, Verantwortung …)','Motivatoren','Motivator'],
+  ['Name von Herzbergs Theorie','Zwei-Faktoren-Theorie','Zweifaktorentheorie']],
+ b_kultur:[['Gemeinsame Werte, Normen und Verhaltensweisen in einem Unternehmen','Unternehmenskultur'],['Kompetenz: Kenntnisse des Fachgebiets','Fachkompetenz'],
+  ['Kompetenz: Probleme systematisch analysieren, Lösungen entwickeln','Methodenkompetenz'],['Kompetenz: mit anderen erfolgreich zusammenarbeiten','Sozialkompetenz'],
+  ['Kompetenz: Selbstreflexion und persönliche Weiterentwicklung','Selbstkompetenz']],
+ b_strat:[['Gewünschtes Zukunftsbild: „Wo wollen wir langfristig hin?“','Vision'],['Aktueller Zweck: „Warum existieren wir?“','Mission'],
+  ['Grundprinzipien des Verhaltens wie Fairness oder Vertrauen','Werte'],['Matrix aus Produkten × Märkten für Wachstumsstrategien','Ansoff-Matrix','Ansoff'],
+  ['Portfolio aus Marktwachstum × relativem Marktanteil','BCG-Matrix','BCG'],['Wo konkurrieren und wie einen nachhaltigen Wettbewerbsvorteil erreichen','Strategie']]};
+begriffe(BWL_BEGR,BWL_TOPICS);

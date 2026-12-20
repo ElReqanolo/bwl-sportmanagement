@@ -263,3 +263,28 @@ m_betrieb:`
 <h3>🛠️ Sach- oder Dienstleistung?</h3>Entsteht ein <b>anfassbares Produkt</b> (Rohstoff, Maschine, Getränk, Schuh)? → Sachleistung. Sonst (Handel, Bank, Transport, Versicherung, Fitnessstudio) → Dienstleistung. Achtung: Der <b>Handel</b> ist ein Dienstleistungsbetrieb, auch wenn er Waren verkauft.
 <h3>🛠️ Transaktionsart bestimmen</h3>Immer zuerst den <b>Anbieter</b>, dann den <b>Nachfrager</b>: Privatperson verkauft an Privatperson → C2C. Unternehmen verkauft an Privatperson → B2C. Privatperson schickt Steuererklärung ans Finanzamt → C2A. Staat zahlt Arbeitslosengeld → A2C.`,
 }).forEach(([id,h])=>MK_TOPICS.find(t=>t.id===id).lern=h);
+
+// ---------- Begriffe zum Eintippen (auch als Zuordnen/Ankreuzen): [Beschreibung, Begriff, weitere richtige Schreibweisen …] ----------
+const MK_BEGR={
+ m_mix:[['P für die Produktpolitik','Product'],['P für die Konditionen- und Preispolitik','Price'],['P für die Distributionspolitik','Place'],['P für die Kommunikationspolitik','Promotion'],
+  ['Ergänztes P für das Personal','People'],['Ergänztes P für den Verkaufsraum','Physical Environment'],['Ergänztes P für die Dienstleistungsprozesse','Process']],
+ m_sinne:[['Sinn mit ca. 80 % der Wahrnehmung, erzeugt den ersten Eindruck','Sehen'],['Sinn für Jingles und akustische Markenführung','Hören'],['Sinn, der mit Gedächtnis Nostalgie weckt (1–4 %)','Riechen'],
+  ['Sinn ohne einzelnes Organ, über die Haut','Fühlen'],['Akustische Markenführung, z. B. Jingles','Sonic Branding'],['Anfassen erhöht die Zahlungsbereitschaft','Endowment-Effekt','Besitztumseffekt','Endowment'],
+  ['Kontaktpunkte zwischen Kunde und Marke, z. B. Point of Sale','Touchpoints','Touchpoint']],
+ m_werbung:[['Werbekonzept: das beworbene Produkt','Werbeobjekt'],['Werbekonzept: die Zielgruppe','Werbesubjekt'],['Werbung, die Personen außerhalb der Zielgruppe erreicht','Streuverluste','Streuverlust'],
+  ['Medium, das die Werbung transportiert, z. B. eine Social-Media-Plattform','Werbeträger'],['Konkrete Form der Werbung, z. B. Video oder Reel','Werbemittel'],
+  ['Letzter Schritt im Werbekonzept','Werbeerfolgskontrolle'],['Inhalt und Aussage der Werbung','Werbebotschaft']],
+ m_plz:[['Modell für den Verlauf von Umsatz und Gewinn eines Produkts über die Zeit','Produktlebenszyklus'],['Phase mit schneller Akzeptanz, ersten Gewinnen','Wachstum','Wachstumsphase'],
+  ['Phase, in der der Absatz zurückgeht und das Produkt ausläuft','Degeneration','Degenerationsphase'],['Punkt, ab dem erstmals Gewinn erzielt wird','Break-even','Break-even-Point'],
+  ['Neustart eines Produkts in der Degenerationsphase','Relaunch'],['Phase, in der das Wachstum sich verlangsamt und fast alle Kunden gekauft haben','Reife','Reifephase'],['Phase, in der der Absatz langsam wächst, noch ohne Gewinn','Einführung','Einführungsphase']],
+ m_people:[['Führende Aufgaben wie Finanzierung oder Personalführung','dispositiv','dispositive Aufgaben'],['Arbeit wie Transport, Lagerung, Kommissionierung','ausführende Arbeit','ausführend'],
+  ['Der Vorgang der Leistungserstellung','Dienstleistungserstellungsprozess'],['Personalextensive Betriebsform im Handel','Discounter']],
+ m_promo:[['Planmäßige Gestaltung und Übermittlung von Informationen an die Adressaten','Kommunikationspolitik'],['Werbung mit Produkteigenschaften, Preis, Service','informierende Werbung','informierend'],
+  ['Werbung, die den Wunsch wecken soll, das Produkt zu besitzen','aktivierende Werbung','aktivierend'],['Widerstände, die Werbebotschaften überwinden sollen','Absatzwiderstände']],
+ m_markt:[['Markt mit Nachfrageüberhang (Knappheitswirtschaft)','Verkäufermarkt'],['Markt mit Angebotsüberhang (Überflussgesellschaft)','Käufermarkt'],
+  ['Schauen und vergleichen, was die Konkurrenz macht','Benchmarking'],['Engpass im Käufermarkt','Absatz'],['Akteure mit Bedürfnissen auf dem Absatzmarkt','Nachfrager']],
+ m_betrieb:[['Transaktion zwischen Unternehmen, z. B. Bestellung beim Zulieferer','B2B'],['Transaktion Unternehmen an Konsument, z. B. Online-Shop','B2C'],
+  ['Transaktion zwischen Privatpersonen, z. B. Kleinanzeigen','C2C'],['Transaktion zwischen öffentlichen Institutionen, z. B. Zoll','A2A'],
+  ['Betrieb mit sozialen, kulturellen oder ökologischen Zielen','Non-Profit','Non-Profit-Organisation','NPO'],['Betrieb, der Rohstoffe, Produktionsmittel oder Verbrauchsgüter erstellt','Sachleistungsbetrieb','Sachleistungsbetriebe'],
+  ['Betrieb, der sich selbst erhalten muss','erwerbswirtschaftlich','Unternehmen']]};
+begriffe(MK_BEGR,MK_TOPICS);
