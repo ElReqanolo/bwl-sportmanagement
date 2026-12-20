@@ -1,11 +1,7 @@
 // ===== BWL: Zusammenfassung Kapitel 1–6 + Klausurhinweise (Sportmanagement) =====
-// nutzt ri, pick, shuffle, de, eur, tn, mc, mcq, QB, G, SUBJ aus index.html
+// nutzt ri, pick, shuffle, de, eur, tn, mc, mcq, QB, G, SUBJ aus engine.js
 // ❗ = laut Skript „!lernen“ bzw. mit Klausurhinweis
 
-// Zuordnungsaufgabe: {Kategorie:[Beispiele]} → Beispiel ziehen, Kategorie wählen (auch in marketing.js genutzt)
-function cls(map,q,sol){const ks=Object.keys(map),k=pick(ks),it=pick(map[k]);return withAlt(mc(q(it),k,ks.filter(x=>x!==k),sol?sol(k,it):`Richtig: <b>${k}</b>`),{match:()=>zuo(map,q('…')+'<br><span class="mut">Ordne jede Zeile richtig zu.</span>')})}
-// Klausuraufgabe mit Musterlösung zum Aufklappen (in den Erklärungen)
-const KA=(aufgabe,loesung)=>`<div class="card" style="margin:1rem 0;border-left:4px solid var(--gold)"><b>📝 So kommt es in der Klausur:</b> ${aufgabe}<details style="margin-top:.5rem"><summary><b>Musterlösung anzeigen</b></summary>${loesung}</details></div>`;
 
 Object.assign(QB,{
 b_grund:[

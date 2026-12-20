@@ -14,8 +14,6 @@ Jedes Thema hat eine **Erklärung** (worum es geht, wie man die Aufgaben löst, 
 
 **Weitere XP:** gewonnener Boss-Kampf +50 XP (ohne Lebensverlust +100), jede fällige Karteikarte, die bei einer Wiederholung „Gewusst“ ist, +2 XP (neue Karten geben keine), einmaliger Sterne-Bonus pro Thema +25 / +50 / +100 XP für ⭐ / ⭐⭐ / ⭐⭐⭐.
 
-**Weitere XP:** gewonnener Boss-Kampf +50 XP (ohne Lebensverlust +100), jede fällige Karteikarte, die bei einer Wiederholung „Gewusst“ ist, +2 XP (neue Karten geben keine), einmaliger Sterne-Bonus pro Thema +25 / +50 / +100 XP für ⭐ / ⭐⭐ / ⭐⭐⭐.
-
 
 **Fokus-Timer** ⏱️ (Knopf in der Kopfzeile): Dauer selbst einstellen (10–120 Minuten, schnell 25/45/60/90), wer durchzieht, bekommt Bonus-XP: 1 XP pro Minute, ab 25 Minuten 2, ab 45 Minuten 3, ab 60 Minuten 4 (25 Min = 50 XP, 45 Min = 135 XP, 60 Min = 240 XP). Kein Leerlauf-Farmen: Die Zeit läuft nur, solange gelernt wird (Antwort prüfen, Karteikarte bewerten, Video/Podcast läuft); nach 3 Minuten ohne Aktivität hält sie an. Wer den Tab länger als 30 Sekunden verlässt, verliert den Fokus und den Bonus. Neuladen der Seite beendet eine laufende Session. Geschaffte Sessions stehen in `S.fok`, die zuletzt gewählte Dauer in `S.fmin`, das zuletzt gewählte Aufgabenziel in `S.fziel`.
 
@@ -24,17 +22,20 @@ Jedes Thema hat eine **Erklärung** (worum es geht, wie man die Aufgaben löst, 
 
 ## Lernvideos und Podcasts (Gemini Notebook / NotebookLM)
 
-Anleitung, fertige Prompts und eine Quelldatei pro Thema liegen in [`notebooklm/`](notebooklm/ANLEITUNG.md). Fertige Dateien kommen nach `podcast/nlm/<id>.m4a` bzw. `video/<id>.mp4` und werden in `NLM` (`podcast.js`) bzw. `VIDEO` (`index.html`) eingetragen. Dann erscheinen sie wie auf der Mathe-Seite am Thema und auf der Fachseite, und das erste vollständige Anschauen/Anhören gibt XP.
+Anleitung, fertige Prompts und eine Quelldatei pro Thema liegen in [`notebooklm/`](notebooklm/ANLEITUNG.md). Fertige Dateien kommen nach `podcast/nlm/<id>.m4a` bzw. `video/<id>.mp4` und werden in `NLM` bzw. `VIDEO` in `medien.js` eingetragen. Dann erscheinen sie wie auf der Mathe-Seite am Thema und auf der Fachseite, und das erste vollständige Anschauen/Anhören gibt XP.
 
 ## Aufbau
 
-- `index.html` – Seitengerüst, Design und Spiellogik (aus der Mathe-Seite übernommen).
+- `index.html` – nur das Seitengerüst; lädt die Dateien unten.
+- `engine.js` + `engine.css` – Spiellogik und Design plus gemeinsame Helfer für die Fach-Dateien (`ri`, `pick`, `shuffle`, `de`, `eur`, `tn`, `mc`, `mcq`, `cls`, `KA`, Fragenbank `QB`). **In beiden Lern-Repos (mathe-lernen und bwl-sportmanagement) identisch:** Änderungen immer in beiden machen. Der Testlauf auf GitHub warnt, wenn sie auseinanderlaufen.
+- `site.js` – was nur diese Seite betrifft: Name, Speicher-Schlüssel, Startfach, Farbe je Fach, Studiengang.
 - `bwl.js`, `marketing.js` – je ein Fach: Fragenbank (`QB`), Zuordnungs-Generatoren (`G`), Themenliste mit Spickzettel, Erklärung (`lern`) und Klausur-Karteikarten (`karten`), Eintrag `SUBJ.<fach>`.
-- `podcast.js` – Liste der Podcast-Folgen (`NLM`).
-- `notebooklm/` – Anleitung, Prompts, Quellen und `export.js` für Gemini Notebook.
+- `medien.js` – alle Videos (`VIDEO`) und Podcast-Folgen (`NLM`); Dateien in `video/` und `podcast/nlm/`.
+- `notebooklm/` – Anleitung, Prompts und Quellen für Gemini Notebook.
+- `tools/` – `selftest.js` (`npm test`), `versionen.js`, `export-notebooklm.js`. Wird nicht von der Seite geladen.
 - `katex/` – KaTeX 0.16.11 für Formeln (MIT-Lizenz).
 
-**Nach jeder Änderung an einer `.js`-Datei** die Zahl hinter `?v=` bei den `<script>`-Zeilen in `index.html` um eins erhöhen, sonst mischt der Browser neue und alte Dateien.
+**Nach jeder Änderung an einer `.js`- oder `.css`-Datei:** `node tools/versionen.js` ausführen. Das setzt hinter jede Datei in `index.html` eine Prüfsumme (`?v=…`), damit der Browser die neue Version lädt statt der alten aus dem Cache. Der Selbsttest schlägt fehl, wenn es vergessen wurde.
 
 ## Online stellen (GitHub Pages)
 
@@ -43,7 +44,7 @@ Settings → Pages → „Deploy from a branch“ → Branch `main`, Ordner `/ (
 ## Selbsttest
 
 ```bash
-npm install
+npm ci
 npx playwright install chromium
 npm test
 ```

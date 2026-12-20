@@ -79,17 +79,17 @@ Gewinn erzielen · Umsatz steigern · Marktanteile erhöhen · Kosten reduzieren
 
 ## Durchgerechnete Beispielaufgaben
 
-**Beispiel 1:** Der Markt für Sportnahrung hat ein Volumen von **17.500.000 €**. Dein Unternehmen setzt **5.075.000 €** um. Wie hoch ist dein Marktanteil (in %)?
+**Beispiel 1:** Der Markt für Sportnahrung hat ein Volumen von **28.000.000 €**. Dein Unternehmen setzt **8.400.000 €** um. Wie hoch ist dein Marktanteil (in %)?
 
-**Ergebnis:** Marktanteil in % = 29
+**Ergebnis:** Marktanteil in % = 30
 
-**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{5.075.000}{17.500.000}\cdot100=29\,\%$$
+**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{8.400.000}{28.000.000}\cdot100=30\,\%$$
 
-**Beispiel 2:** Der Markt für Sportnahrung hat ein Volumen von **24.000.000 €**. Dein Unternehmen setzt **6.960.000 €** um. Wie hoch ist dein Marktanteil (in %)?
+**Beispiel 2:** Der Markt für Sportnahrung hat ein Volumen von **27.000.000 €**. Dein Unternehmen setzt **3.915.000 €** um. Wie hoch ist dein Marktanteil (in %)?
 
-**Ergebnis:** Marktanteil in % = 29
+**Ergebnis:** Marktanteil in % = 14,5
 
-**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{6.960.000}{24.000.000}\cdot100=29\,\%$$
+**Lösungsweg:** $$\text{Marktanteil}=\frac{\text{eigener Umsatz}}{\text{Marktvolumen}}\cdot100=\frac{3.915.000}{27.000.000}\cdot100=14{,}5\,\%$$
 
 ## Prüfungsfragen mit Antworten
 
