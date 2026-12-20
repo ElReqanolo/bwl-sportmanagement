@@ -1,4 +1,4 @@
-// ===== Einstellungen dieser Seite. Alles andere ist in beiden Lern-Repos gleich (Original in mathe-lernen). =====
+// ===== Einstellungen dieser Seite. Alles andere ist in beiden Lern-Repos gleich (Original in facility-management). =====
 const SITE={
   title:'Lern-Quest · BWL & Marketing',                 // Titel im Browser-Tab
   name:'Sportmanagement',                               // steht über der Fachauswahl

@@ -1,8 +1,8 @@
 # Lernvideos und Podcasts mit Gemini Notebook (früher NotebookLM)
 
-Hier liegt alles, um für jedes Thema der Lernseite ein **Lernvideo** (Video Overview) und einen **Podcast** (Audio Overview) zu erstellen und auf der Seite einzubauen – genau wie auf der Mathe-Seite.
+Hier liegt alles, um für jedes Thema der Lernseite ein **Lernvideo** (Video Overview) und einen **Podcast** (Audio Overview) zu erstellen und auf der Seite einzubauen – genau wie auf der FM-Seite.
 
-- `NotebookLM_Quellen/` – gleicher Aufbau wie bei der Mathe-Seite: pro Fach ein Ordner mit nummerierten Themen-Dateien (`BWL/01_…md`, `Marketing/04_Produktlebenszyklus.md`, …) und eine Datei mit allen Themen (`BWL_alle_Themen.md`, `Marketing_alle_Themen.md`). Jede Datei enthält Klausurrahmen, Erklärung, Klausuraufgabe mit Musterlösung, Spickzettel, Formeln/Rechenbeispiele und alle Prüfungsfragen mit Antworten – nur aus deinen neuen Unterlagen.
+- `NotebookLM_Quellen/` – gleicher Aufbau wie bei der FM-Seite: pro Fach ein Ordner mit nummerierten Themen-Dateien (`BWL/01_…md`, `Marketing/04_Produktlebenszyklus.md`, …) und eine Datei mit allen Themen (`BWL_alle_Themen.md`, `Marketing_alle_Themen.md`). Jede Datei enthält Klausurrahmen, Erklärung, Klausuraufgabe mit Musterlösung, Spickzettel, Formeln/Rechenbeispiele und alle Prüfungsfragen mit Antworten – nur aus deinen neuen Unterlagen.
 - `tools/export-notebooklm.js` – erzeugt die Quellen neu, wenn sich Inhalte in `bwl.js` oder `marketing.js` ändern: `node tools/export-notebooklm.js` (schreibt nach `notebooklm/NotebookLM_Quellen/`; gleiche Inhalte ergeben gleiche Dateien)
 
 ## 1. Notebook anlegen
@@ -18,7 +18,7 @@ Hier liegt alles, um für jedes Thema der Lernseite ein **Lernvideo** (Video Ove
 ## 2. Podcast erstellen (Audio Overview)
 
 Studio → **Audio Overview** → Anpassen (Stift-Symbol):
-- **Format:** Deep Dive (zwei Stimmen, wie auf der Mathe-Seite)
+- **Format:** Deep Dive (zwei Stimmen, wie auf der FM-Seite)
 - **Sprache:** Deutsch
 - **Fokus/Prompt** (falls ein Textfeld angeboten wird) – diesen Text einfügen und `THEMA` ersetzen:
 
@@ -61,7 +61,7 @@ Die Erstellung kann über 30 Minuten dauern. Danach **Herunterladen**.
 
 ## 4. Dateien verkleinern
 
-Die Dateien sind oft groß; GitHub erlaubt höchstens 100 MB pro Datei. Mit [ffmpeg](https://ffmpeg.org) (gleiche Einstellungen wie auf der Mathe-Seite):
+Die Dateien sind oft groß; GitHub erlaubt höchstens 100 MB pro Datei. Mit [ffmpeg](https://ffmpeg.org) (gleiche Einstellungen wie auf der FM-Seite):
 
 ```bash
 # Podcast (aus ~16 MB werden ~5 MB)
